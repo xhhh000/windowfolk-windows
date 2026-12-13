@@ -40,11 +40,11 @@ git push -u origin main
 
 - 名字 `windowfolk-windows`，**公开**。
 - **不要**初始化 README / .gitignore / LICENSE，否则远端先有一个提交，推送时要先 merge。
-- 推上去之后应该看到 548 个文件、约 11 MB、2 个提交，分支 `main`。
+- 推上去之后应该看到 551 个文件、约 11 MB、3 个提交，分支 `main`。
 
 ## 作者信息（可选，但建议先改）
 
-当前两条提交的作者是占位值：`Windowfolk Port <port@localhost>`。想改成你自己：
+当前三条提交的作者是占位值：`Windowfolk Port <port@localhost>`。想改成你自己：
 
 ```bash
 git config user.name  "你的名字"
@@ -53,7 +53,7 @@ git config user.email "你的邮箱"
 # 只改最新一条
 git commit --amend --reset-author --no-edit
 
-# 或改全部（两条都改）
+# 或改全部（三条都改）
 git rebase -r --root --exec 'git commit --amend --no-edit --reset-author'
 ```
 
