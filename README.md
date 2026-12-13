@@ -85,9 +85,13 @@ bash setup/install-imp-hypot.sh
 ### 4. 编译
 
 ```bash
-cd windowfolk-upstream
-swift build
+bash scripts/build.sh
 ```
+
+等价于 `cd windowfolk-upstream && swift build` 再复制运行时 DLL——**两步都要做**：
+`swift build` 只产出 exe，Swift 运行时那 187 个 DLL 还在工具链里。不复制过去，直接双击
+exe 会报 `error while loading shared libraries: BlocksRuntime.dll`；`swift run` 能跑是因为它
+临时把工具链加进了 PATH。
 
 产物：`.build/out/Products/Debug-windows-x86_64/WindowfolkWin.exe`。
 
@@ -115,8 +119,10 @@ swift test --no-parallel -j 1
 | 命令 | 作用 |
 |---|---|
 | `source ./swift-env.sh` | 每个新终端都要先执行 |
-| `swift build` | 编译（在 `windowfolk-upstream/` 里） |
-| `swift test --no-parallel -j 1` | 全量测试 |
+| `bash scripts/build.sh` | 编译 + 复制运行时 DLL（推荐） |
+| `bash scripts/build.sh --tests` | 同上，并编译测试目标 |
+| `swift test --no-parallel -j 1` | 全量测试（在 `windowfolk-upstream/` 里） |
+| `bash scripts/copy-runtime-dlls.sh` | 只补拷运行时 DLL |
 | `bash scripts/run-suites.sh` | 逐套件跑，定位让 runner 崩掉的套件 |
 | `bash scripts/run-suites.sh core` | 同上，但只跑核心（需先 `bash scripts/make-core-copy.sh`） |
 | `bash scripts/make-core-copy.sh` | 从 upstream 重新生成 `windowfolk-core/` |

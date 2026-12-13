@@ -157,6 +157,12 @@ macOS 用窗口列表 + 全屏标记判断；Windows 侧用前台进程 PID + �
 **11. 批量脚本编码**
 → `.cmd` 里写中文会被按 GBK 解析，直接报"不是内部或外部命令"。Windows 批处理一律用 ASCII。
 
+**12. 新克隆的仓库编译通过，但 exe 一跑就崩**
+→ `error while loading shared libraries: BlocksRuntime.dll`。`swift build` 只产出 exe，
+Swift 运行时那 187 个 DLL 留在工具链里；`swift run` 能跑是因为它临时改了 PATH。
+→ `scripts/copy-runtime-dlls.sh` 把 `$TOOLCHAIN_BIN/*.dll` 复制到产物目录，
+`scripts/build.sh` 已经把这步串进去了。**别只跑 `swift build`。**
+
 ## 关键决策（以及为什么）
 
 | 决策 | 理由 |
@@ -176,7 +182,11 @@ git clone <这个仓库>
 cd <仓库>
 bash setup/install-imp-hypot.sh      # 一次性
 source ./swift-env.sh
-cd windowfolk-upstream && swift build && swift test --no-parallel -j 1
+bash scripts/build.sh                # 编译 + 复制运行时 DLL
+cd windowfolk-upstream && swift test --no-parallel -j 1
 ```
 
 跑绿之后，按「未完成」的 1 → 2 → 3 顺序推进。第 1 条（真实点击）最值钱，其余都是打磨。
+
+> 已用「克隆一份到干净目录 + 只跑仓库里的脚本」验证过这条链路：编译通过、
+> 187 个运行时 DLL 拷齐、`--probe` 能读 45 张素材、窗口表正常。
