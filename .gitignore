@@ -47,3 +47,6 @@ desktop.ini
 # ---- 与本项目无关的散落文件（同一工作目录里的其它任务产物）----
 pelican-bike.html
 *.miora
+
+# 交接用的仓库快照（生成物，不入库）
+*.bundle
