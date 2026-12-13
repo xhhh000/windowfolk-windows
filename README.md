@@ -27,7 +27,7 @@ windowfolk-core/         只含核心 + 测试的同源副本，由 scripts/make
 swift-property-based/    测试用的属性测试库，本地依赖（vendored）
 setup/                   imp_hypot.lib 的生成脚本（见下）
 scripts/                 逐套件跑测试、重建核心副本
-ui/                      界面截图（设置窗口、日记窗口）
+ui/                      截图证据（设置窗口、日记窗口、桌面上实际合成的工具箱）
 test-run-final.txt       最后一次全量测试的完整输出
 legacy/                  早期 PowerShell 原型，不是移植版，仅留档
 ```
