@@ -7,6 +7,9 @@
 **能编译、能跑、605 个测试全过、桌面合成效果已验证。** 还差三件收尾的事：真实鼠标键盘的
 交互验收、托盘图标的可发现性、打包成一个像样的分发物。见「未完成」。
 
+仓库已推送：<https://github.com/xhhh000/windowfolk-windows>（`main`，6 个提交，551 个文件）。
+换机接手、SSH 443 通道配置、作者信息怎么改，见 `PUSH.md`。
+
 ## 验收证据（可复现）
 
 | 项目 | 结果 | 证据 |
@@ -163,6 +166,13 @@ Swift 运行时那 187 个 DLL 留在工具链里；`swift run` 能跑是因为�
 → `scripts/copy-runtime-dlls.sh` 把 `$TOOLCHAIN_BIN/*.dll` 复制到产物目录，
 `scripts/build.sh` 已经把这步串进去了。**别只跑 `swift build`。**
 
+**13. `git push` 报 `CONNECT tunnel failed, response 502`**
+→ 代理拦了 `github.com:443`，但 `ssh.github.com:443` 直连是通的。
+→ 在 `~/.ssh/config` 里把 `Host github.com` 的 `HostName` 指向 `ssh.github.com`、
+`Port` 443，之后 `git clone git@github.com:...` 和 `push` 自动走这条通道。
+→ 症状迷惑点：`git ls-remote` 会偶发成功（代理偶尔放行，8 次里中 2 次），
+别拿一次成功当网络正常，要连试多次。
+
 ## 关键决策（以及为什么）
 
 | 决策 | 理由 |
@@ -178,8 +188,8 @@ Swift 运行时那 187 个 DLL 留在工具链里；`swift run` 能跑是因为�
 ## 明天从哪开始
 
 ```bash
-git clone <这个仓库>
-cd <仓库>
+git clone git@github.com:xhhh000/windowfolk-windows.git
+cd windowfolk-windows
 bash setup/install-imp-hypot.sh      # 一次性
 source ./swift-env.sh
 bash scripts/build.sh                # 编译 + 复制运行时 DLL
