@@ -1,0 +1,1533 @@
+Building for debugging...
+[Computing dependencies]
+[Pre-planning 1 / 184]
+[Planning deferred tasks]
+Build complete! (1.33 secs)
+warning: unable to create symbolic link at C:\Users\47497879\WorkBuddy\2026-12-13-10-39-40\windowfolk-upstream\.build\debug: encountered an I/O error (code: 512) while reading C:\Users\47497879\WorkBuddy\2026-12-13-10-39-40\windowfolk-upstream\.build\debug
+Test Suite 'All tests' started at 2026-12-13 12:24:48.058
+Test Suite 'Debug-windows-x86_64.xctest' started at 2026-12-13 12:24:48.060
+Test Suite 'Debug-windows-x86_64.xctest' passed at 2026-12-13 12:24:48.060
+	 Executed 0 tests, with 0 failures (0 unexpected) in 0.0 (0.0) seconds
+Test Suite 'All tests' passed at 2026-12-13 12:24:48.060
+	 Executed 0 tests, with 0 failures (0 unexpected) in 0.0 (0.0) seconds
+◊ Test run started.
+→ Testing Library Version: 6.4.3 (ba0861fb203553c)
+→ Target Platform: x86_64-unknown-windows-msvc
+◊ Suite ActivityEngineTests started.
+◊ Test idleResidentsHaveExactlyOneActivity() started.
+√ Test idleResidentsHaveExactlyOneActivity() passed after 1.752 seconds.
+◊ Test chairOccupancyInvariant() started.
+√ Test chairOccupancyInvariant() passed after 1.598 seconds.
+√ Suite ActivityEngineTests passed after 3.351 seconds.
+◊ Suite ActivityExampleTests started.
+◊ Test visitStaysExactlyVisitStayDurationAndSittingHostKeepsSitting() started.
+√ Test visitStaysExactlyVisitStayDurationAndSittingHostKeepsSitting() passed after 0.019 seconds.
+◊ Test sittingEndsExactlyAtSitDurationReleasingChairAndResettingWalkDistance() started.
+√ Test sittingEndsExactlyAtSitDurationReleasingChairAndResettingWalkDistance() passed after 0.004 seconds.
+◊ Test admireFlowerFacesFlowerWithFlowerBubbleForVisitStayDuration() started.
+√ Test admireFlowerFacesFlowerWithFlowerBubbleForVisitStayDuration() passed after 0.015 seconds.
+◊ Test localClockCrossingNightEndWakesSleeper() started.
+√ Test localClockCrossingNightEndWakesSleeper() passed after 0.001 seconds.
+◊ Test autoOverrideOnDaytimeWakesSleeper() started.
+√ Test autoOverrideOnDaytimeWakesSleeper() passed after 0.001 seconds.
+◊ Test draggedLampWakesSleeperThenReplacedLampSleepsAgainWithOneSleptEach() started.
+√ Test draggedLampWakesSleeperThenReplacedLampSleepsAgainWithOneSleptEach() passed after 0.010 seconds.
+◊ Test admireFlowerAbandonedExactlyAtReachTimeoutWithoutBubble() started.
+√ Test admireFlowerAbandonedExactlyAtReachTimeoutWithoutBubble() passed after 0.001 seconds.
+◊ Test sleepAbandonedAtReachTimeoutWithoutSleptOrBubble() started.
+√ Test sleepAbandonedAtReachTimeoutWithoutSleptOrBubble() passed after 0.001 seconds.
+√ Suite ActivityExampleTests passed after 0.054 seconds.
+◊ Suite "ActivityPlanner 属性测试" started.
+◊ Test executableMatchesReference() started.
+√ Test executableMatchesReference() passed after 0.048 seconds.
+◊ Test chooseFollowsWeightedRule() started.
+√ Test chooseFollowsWeightedRule() passed after 0.098 seconds.
+√ Suite "ActivityPlanner 属性测试" passed after 0.147 seconds.
+◊ Suite "ActivityPlanner 可执行判定与选择单元测试" started.
+◊ Test "白天：按条件判定，rest 取最近的空闲 Chair，admire_flower 只看 bloom，没有 sleep" started.
+√ Test "白天：按条件判定，rest 取最近的空闲 Chair，admire_flower 只看 bloom，没有 sleep" passed after 0.001 seconds.
+◊ Test "夜晚：sleep 目标为路线最短的已放置 Lamp，拖动中的 Lamp 不算" started.
+√ Test "夜晚：sleep 目标为路线最短的已放置 Lamp，拖动中的 Lamp 不算" passed after 0.001 seconds.
+◊ Test "站在 Home_Window 上、Home 不可达、对方不可定位或无位置时的判定" started.
+√ Test "站在 Home_Window 上、Home 不可达、对方不可定位或无位置时的判定" passed after 0.001 seconds.
+◊ Test "Night 且 sleep 可执行时直接选 sleep，不消耗随机数" started.
+√ Test "Night 且 sleep 可执行时直接选 sleep，不消耗随机数" passed after 0.001 seconds.
+◊ Test "选择属于可执行集合、确定，wander 时长在区间内" started.
+√ Test "选择属于可执行集合、确定，wander 时长在区间内" passed after 0.016 seconds.
+◊ Test "location(of:world:) 把 Attachment 换算为 Surface 和 x" started.
+√ Test "location(of:world:) 把 Attachment 换算为 Surface 和 x" passed after 0.001 seconds.
+√ Suite "ActivityPlanner 可执行判定与选择单元测试" passed after 0.018 seconds.
+◊ Suite ActivityProgressUnitTests started.
+◊ Test dayNightOverrideTakesEffectInSameFrame() started.
+√ Test dayNightOverrideTakesEffectInSameFrame() passed after 0.001 seconds.
+◊ Test restSitsOnChairAndDraggingChairStandsResidentUp() started.
+√ Test restSitsOnChairAndDraggingChairStandsResidentUp() passed after 0.023 seconds.
+◊ Test sittingEndsAfterSitDurationAndResetsWalkDistance() started.
+√ Test sittingEndsAfterSitDurationAndResetsWalkDistance() passed after 0.008 seconds.
+◊ Test sleepsNearLampPokeOnlyQuestionThenWakesWhenNightEnds() started.
+√ Test sleepsNearLampPokeOnlyQuestionThenWakesWhenNightEnds() passed after 0.032 seconds.
+◊ Test draggingLampWakesSleeper() started.
+√ Test draggingLampWakesSleeper() passed after 0.001 seconds.
+◊ Test closingWindowUnderSleeperWritesSurfaceGone() started.
+√ Test closingWindowUnderSleeperWritesSurfaceGone() passed after 0.001 seconds.
+◊ Test visitStaysThenWritesVisitedAndHostResumes() started.
+√ Test visitStaysThenWritesVisitedAndHostResumes() passed after 0.059 seconds.
+◊ Test reachTimeoutAbandonsWithoutWaitingOrBubble() started.
+√ Test reachTimeoutAbandonsWithoutWaitingOrBubble() passed after 0.004 seconds.
+◊ Test idleResidentsAlwaysHaveAnActivity() started.
+√ Test idleResidentsAlwaysHaveAnActivity() passed after 0.040 seconds.
+◊ Test fallingStartedAfterPlanDropsActivityInSameFrame() started.
+√ Test fallingStartedAfterPlanDropsActivityInSameFrame() passed after 0.008 seconds.
+◊ Test activitiesDisabledByDefaultKeepsV1Behavior() started.
+√ Test activitiesDisabledByDefaultKeepsV1Behavior() passed after 0.003 seconds.
+◊ Test activeResidentStatesIncludeRunning() started.
+√ Test activeResidentStatesIncludeRunning() passed after 0.001 seconds.
+√ Suite ActivityProgressUnitTests passed after 0.184 seconds.
+◊ Suite ArchitectureTests started.
+◊ Test importParserRecognizesForbiddenForms() started.
+√ Test importParserRecognizesForbiddenForms() passed after 0.001 seconds.
+◊ Test coreDoesNotImportAppKitOrSpriteKit() started.
+√ Test coreDoesNotImportAppKitOrSpriteKit() passed after 0.192 seconds.
+√ Suite ArchitectureTests passed after 0.192 seconds.
+◊ Suite AssetCatalogTests started.
+◊ Test catalogCoversEveryRequiredItemExactlyOnce() started.
+√ Test catalogCoversEveryRequiredItemExactlyOnce() passed after 0.001 seconds.
+◊ Test v2AssetsAreNewAndDistinct() started.
+√ Test v2AssetsAreNewAndDistinct() passed after 0.001 seconds.
+◊ Test keyHelpersResolveToCatalogEntries() started.
+√ Test keyHelpersResolveToCatalogEntries() passed after 0.001 seconds.
+◊ Test spriteMetricsMatchCatalogSizes() started.
+√ Test spriteMetricsMatchCatalogSizes() passed after 0.001 seconds.
+◊ Test artSpecListsEveryFileNameWithMatchingSpec() started.
+√ Test artSpecListsEveryFileNameWithMatchingSpec() passed after 0.006 seconds.
+◊ Test artSpecStateTableMatchesFrameCounts() started.
+√ Test artSpecStateTableMatchesFrameCounts() passed after 0.001 seconds.
+◊ Test validationAcceptsExactSpecForEveryEntry() started.
+√ Test validationAcceptsExactSpecForEveryEntry() passed after 0.001 seconds.
+◊ Test validationRejectsWrongSizeAndFrameCount() started.
+√ Test validationRejectsWrongSizeAndFrameCount() passed after 0.001 seconds.
+◊ Test validationRejectsUnknownNamesAndCaseVariants() started.
+√ Test validationRejectsUnknownNamesAndCaseVariants() passed after 0.001 seconds.
+◊ Test directoryCandidatesFollowDocumentedOrder() started.
+√ Test directoryCandidatesFollowDocumentedOrder() passed after 0.001 seconds.
+◊ Test selectDirectoryUsesFirstExistingOnly() started.
+√ Test selectDirectoryUsesFirstExistingOnly() passed after 0.001 seconds.
+◊ Test selectDirectoryWithRealFileSystem() started.
+√ Test selectDirectoryWithRealFileSystem() passed after 0.005 seconds.
+√ Suite AssetCatalogTests passed after 0.019 seconds.
+◊ Suite ResidentFollowAndFallTests started.
+◊ Test residentFollowsMovedWindow() started.
+√ Test residentFollowsMovedWindow() passed after 0.001 seconds.
+◊ Test closingWindowDropsResidentOntoLowerLedge() started.
+√ Test closingWindowDropsResidentOntoLowerLedge() passed after 0.001 seconds.
+◊ Test closingWindowDropsResidentToGround() started.
+√ Test closingWindowDropsResidentToGround() passed after 0.001 seconds.
+◊ Test hiddenWindowResidentStaysAndResumesWithSameOffset() started.
+√ Test hiddenWindowResidentStaysAndResumesWithSameOffset() passed after 0.004 seconds.
+◊ Test showingNarrowedHiddenWindowClampsResident() started.
+√ Test showingNarrowedHiddenWindowClampsResident() passed after 0.001 seconds.
+◊ Test narrowingWindowClampsResidentToLedge() started.
+√ Test narrowingWindowClampsResidentToLedge() passed after 0.001 seconds.
+◊ Test partiallyCoveredLedgeClampsToNearestRemainingSegment() started.
+√ Test partiallyCoveredLedgeClampsToNearestRemainingSegment() passed after 0.001 seconds.
+◊ Test fullyCoveredLedgeMakesResidentFall() started.
+√ Test fullyCoveredLedgeMakesResidentFall() passed after 0.001 seconds.
+◊ Test closedWhileHiddenFallsFromLastVisiblePosition() started.
+√ Test closedWhileHiddenFallsFromLastVisiblePosition() passed after 0.002 seconds.
+√ Suite ResidentFollowAndFallTests passed after 0.012 seconds.
+◊ Suite AttachmentPropertyTests started.
+◊ Test translationKeepsOffsetsAndFollows() started.
+√ Test translationKeepsOffsetsAndFollows() passed after 0.094 seconds.
+◊ Test clampOrFall() started.
+√ Test clampOrFall() passed after 0.035 seconds.
+◊ Test hideShowRoundTrip() started.
+√ Test hideShowRoundTrip() passed after 0.924 seconds.
+◊ Test closingDropsEverythingAttached() started.
+√ Test closingDropsEverythingAttached() passed after 1.461 seconds.
+√ Suite AttachmentPropertyTests passed after 2.516 seconds.
+◊ Suite AttachmentUnitTests started.
+◊ Test windowAttachmentFollowsTranslation() started.
+√ Test windowAttachmentFollowsTranslation() passed after 0.001 seconds.
+◊ Test hiddenOrUnknownWindowHasNoPosition() started.
+√ Test hiddenOrUnknownWindowHasNoPosition() passed after 0.001 seconds.
+◊ Test groundAndFreePositions() started.
+√ Test groundAndFreePositions() passed after 0.001 seconds.
+◊ Test clampKeepsOffsetInsideLedge() started.
+√ Test clampKeepsOffsetInsideLedge() passed after 0.001 seconds.
+◊ Test clampMovesToNearestRemainingLedge() started.
+√ Test clampMovesToNearestRemainingLedge() passed after 0.001 seconds.
+◊ Test clampReturnsNilWhenFullyCovered() started.
+√ Test clampReturnsNilWhenFullyCovered() passed after 0.001 seconds.
+◊ Test landingAttachment() started.
+√ Test landingAttachment() passed after 0.001 seconds.
+√ Suite AttachmentUnitTests passed after 0.001 seconds.
+◊ Suite BridgeHangTests started.
+◊ Test residentOnFailingPlankHangsThenFalls() started.
+√ Test residentOnFailingPlankHangsThenFalls() passed after 0.009 seconds.
+◊ Test everyResidentOnPlankHangsFromSameFrame() started.
+√ Test everyResidentOnPlankHangsFromSameFrame() passed after 0.007 seconds.
+◊ Test debugSeekCrossesBridgeToResidentB() started.
+√ Test debugSeekCrossesBridgeToResidentB() passed after 0.042 seconds.
+◊ Test hiddenWindowIsExcludedFromNavGraph() started.
+√ Test hiddenWindowIsExcludedFromNavGraph() passed after 0.001 seconds.
+◊ Test seekWaitsWhenUnreachable() started.
+√ Test seekWaitsWhenUnreachable() passed after 0.001 seconds.
+◊ Test demoPlacesBothResidentsOnDifferentWindows() started.
+√ Test demoPlacesBothResidentsOnDifferentWindows() passed after 0.001 seconds.
+◊ Test demoWithoutWindowsPlacesBothOnGround() started.
+√ Test demoWithoutWindowsPlacesBothOnGround() passed after 0.001 seconds.
+√ Suite BridgeHangTests passed after 0.062 seconds.
+◊ Suite ChaseEngineUnitTests started.
+◊ Test readyHoldsUntilReadyDurationThenRuns() started.
+√ Test readyHoldsUntilReadyDurationThenRuns() passed after 0.002 seconds.
+◊ Test hiddenRunnerMakesChaserWaitAndRunnerHold() started.
+√ Test hiddenRunnerMakesChaserWaitAndRunnerHold() passed after 0.001 seconds.
+◊ Test caughtFulfillsAndBothCelebrateWithHearts() started.
+√ Test caughtFulfillsAndBothCelebrateWithHearts() passed after 0.001 seconds.
+◊ Test escapedAfterChaseDurationWhenFarApart() started.
+√ Test escapedAfterChaseDurationWhenFarApart() passed after 0.001 seconds.
+◊ Test landingFacesOtherOnSameFrame() started.
+√ Test landingFacesOtherOnSameFrame() passed after 0.001 seconds.
+◊ Test engineRunsChaseToOutcome() started.
+√ Test engineRunsChaseToOutcome() passed after 0.029 seconds.
+√ Suite ChaseEngineUnitTests passed after 0.034 seconds.
+◊ Suite ChaseExampleTests started.
+◊ Test fallDuringReadyLandsFacingOtherAndKeepsReadyTimer() started.
+√ Test fallDuringReadyLandsFacingOtherAndKeepsReadyTimer() passed after 0.004 seconds.
+◊ Test fallDuringRunningKeepsChaseTimer() started.
+√ Test fallDuringRunningKeepsChaseTimer() passed after 0.104 seconds.
+◊ Test hiddenWindowDuringRunningKeepsChaseTimer() started.
+√ Test hiddenWindowDuringRunningKeepsChaseTimer() passed after 0.120 seconds.
+◊ Test caughtWinsWhenChaseDurationEndsOnSameFrame() started.
+√ Test caughtWinsWhenChaseDurationEndsOnSameFrame() passed after 0.100 seconds.
+◊ Test uncelebratedResidentPicksActivityAfterRecoveryKeepingWalkDistance(_:) started.
+◊ Test case passing 1 argument absence → .hidden to uncelebratedResidentPicksActivityAfterRecoveryKeepingWalkDistance(_:) started.
+◊ Test case passing 1 argument absence → .falling to uncelebratedResidentPicksActivityAfterRecoveryKeepingWalkDistance(_:) started.
+√ Test uncelebratedResidentPicksActivityAfterRecoveryKeepingWalkDistance(_:) with 2 test cases passed after 0.226 seconds.
+√ Suite ChaseExampleTests passed after 0.557 seconds.
+◊ Suite ChaseOutcomeTests started.
+◊ Test caughtAndEscapedLookTheSame() started.
+√ Test caughtAndEscapedLookTheSame() passed after 3.464 seconds.
+√ Suite ChaseOutcomeTests passed after 3.464 seconds.
+◊ Suite ChaseRulesTests started.
+◊ Test catchDetermination() started.
+√ Test catchDetermination() passed after 0.024 seconds.
+◊ Test fleeTargetSelection() started.
+√ Test fleeTargetSelection() passed after 0.074 seconds.
+√ Suite ChaseRulesTests passed after 0.099 seconds.
+◊ Suite "ChaseRules 单元测试" started.
+◊ Test "候选点：长线段两端内收，短线段取中点，不可达 Surface 不出候选，按 (SurfaceID, x) 排序" started.
+√ Test "候选点：长线段两端内收，短线段取中点，不可达 Surface 不出候选，按 (SurfaceID, x) 排序" passed after 0.001 seconds.
+◊ Test "Flee_Target：Chaser 距离最远者优先，不可达视为最远，并列取 Runner 更近、再取 x 较小" started.
+√ Test "Flee_Target：Chaser 距离最远者优先，不可达视为最远，并列取 Runner 更近、再取 x 较小" passed after 0.001 seconds.
+◊ Test "抓到判定：同一 Surface、距离 ≤ 16（含边界），排除空中状态、隐藏窗口和没有位置" started.
+√ Test "抓到判定：同一 Surface、距离 ≤ 16（含边界），排除空中状态、隐藏窗口和没有位置" passed after 0.001 seconds.
+√ Suite "ChaseRules 单元测试" passed after 0.001 seconds.
+◊ Suite ChaseSpeedTests started.
+◊ Test chaserAndRunnerRunAtScaledWalkSpeed() started.
+√ Test chaserAndRunnerRunAtScaledWalkSpeed() passed after 2.723 seconds.
+√ Suite ChaseSpeedTests passed after 2.723 seconds.
+◊ Suite ChasePropertyTests started.
+◊ Test readyPhaseHoldsAndFacesOther() started.
+√ Test readyPhaseHoldsAndFacesOther() passed after 0.259 seconds.
+◊ Test reachabilityConsistentDuringChase() started.
+√ Test reachabilityConsistentDuringChase() passed after 1.123 seconds.
+√ Suite ChasePropertyTests passed after 1.383 seconds.
+◊ Suite ChatCompletionsUnitTests started.
+◊ Test requestPostsToConfiguredEndpointWithBearerHeader() started.
+√ Test requestPostsToConfiguredEndpointWithBearerHeader() passed after 0.002 seconds.
+◊ Test requestBodyHasModelAndMessagesOnly() started.
+√ Test requestBodyHasModelAndMessagesOnly() passed after 0.001 seconds.
+◊ Test parsesFirstChoiceContent() started.
+√ Test parsesFirstChoiceContent() passed after 0.001 seconds.
+◊ Test nonSuccessStatusIsHTTPFailure() started.
+√ Test nonSuccessStatusIsHTTPFailure() passed after 0.001 seconds.
+◊ Test malformedBodiesAreInvalidResponse() started.
+√ Test malformedBodiesAreInvalidResponse() passed after 0.003 seconds.
+◊ Test blankContentIsEmptyText() started.
+√ Test blankContentIsEmptyText() passed after 0.001 seconds.
+√ Suite ChatCompletionsUnitTests passed after 0.008 seconds.
+◊ Suite DayNightPropertyTests started.
+◊ Test nightDecisionFollowsOverrideAndLocalTime() started.
+√ Test nightDecisionFollowsOverrideAndLocalTime() passed after 0.002 seconds.
+√ Suite DayNightPropertyTests passed after 0.002 seconds.
+◊ Suite DayNightUnitTests started.
+◊ Test tunablesDefaultNightWindow() started.
+√ Test tunablesDefaultNightWindow() passed after 0.001 seconds.
+◊ Test boundaryTimes(hour:minute:second:expected:) started.
+◊ Test case passing 4 arguments hour → 18, minute → 59, second → 59, expected → false to boundaryTimes(hour:minute:second:expected:) started.
+◊ Test case passing 4 arguments hour → 19, minute → 0, second → 0, expected → true to boundaryTimes(hour:minute:second:expected:) started.
+◊ Test case passing 4 arguments hour → 5, minute → 59, second → 59, expected → true to boundaryTimes(hour:minute:second:expected:) started.
+◊ Test case passing 4 arguments hour → 6, minute → 0, second → 0, expected → false to boundaryTimes(hour:minute:second:expected:) started.
+√ Test boundaryTimes(hour:minute:second:expected:) with 4 test cases passed after 0.001 seconds.
+◊ Test overrideIgnoresClock() started.
+√ Test overrideIgnoresClock() passed after 0.001 seconds.
+◊ Test constantsOverloadReadsCustomValues() started.
+√ Test constantsOverloadReadsCustomValues() passed after 0.001 seconds.
+◊ Test manualClockSetProducesLocalTime() started.
+√ Test manualClockSetProducesLocalTime() passed after 0.001 seconds.
+◊ Test manualClockAdvanceCrossesBoundaries() started.
+√ Test manualClockAdvanceCrossesBoundaries() passed after 0.001 seconds.
+√ Suite DayNightUnitTests passed after 0.002 seconds.
+◊ Suite DebugTriggerTests started.
+◊ Test triggerMatchesReferencePremise() started.
+√ Test triggerMatchesReferencePremise() passed after 0.041 seconds.
+◊ Test engineTriggerCommand() started.
+√ Test engineTriggerCommand() passed after 0.273 seconds.
+√ Suite DebugTriggerTests passed after 0.315 seconds.
+◊ Suite DecorEngineUnitTests started.
+◊ Test ledgeDecorFollowsWindowMove() started.
+√ Test ledgeDecorFollowsWindowMove() passed after 0.001 seconds.
+◊ Test hiddenWindowKeepsDecorAndClosedWhileHiddenFallsPassively() started.
+√ Test hiddenWindowKeepsDecorAndClosedWhileHiddenFallsPassively() passed after 0.001 seconds.
+◊ Test closingWindowDropsDecorToGroundAndMarksPlaced() started.
+√ Test closingWindowDropsDecorToGroundAndMarksPlaced() passed after 0.001 seconds.
+◊ Test fullyCoveredLedgeDropsDecorToLowerLedge() started.
+√ Test fullyCoveredLedgeDropsDecorToLowerLedge() passed after 0.001 seconds.
+◊ Test failingPlankDropsDecorOnItPassively() started.
+√ Test failingPlankDropsDecorOnItPassively() passed after 0.019 seconds.
+◊ Test fallingDecorLandsOnPlacedPlank() started.
+√ Test fallingDecorLandsOnPlacedPlank() passed after 0.002 seconds.
+◊ Test unsupportedDecorFallsPassivelyAndLandsOnGround() started.
+√ Test unsupportedDecorFallsPassivelyAndLandsOnGround() passed after 0.001 seconds.
+◊ Test decorsDoNotChangeNavGraphOrSurfaces() started.
+√ Test decorsDoNotChangeNavGraphOrSurfaces() passed after 0.001 seconds.
+◊ Test unlockedDecorDrivesToolboxLayoutAndHitRegions() started.
+√ Test unlockedDecorDrivesToolboxLayoutAndHitRegions() passed after 0.001 seconds.
+◊ Test emptyUnlockedDecorKeepsV1Toolbox() started.
+√ Test emptyUnlockedDecorKeepsV1Toolbox() passed after 0.001 seconds.
+√ Suite DecorEngineUnitTests passed after 0.027 seconds.
+◊ Suite DecorInteractionTests started.
+◊ Test decorSlotDragOutAndLimit() started.
+√ Test decorSlotDragOutAndLimit() passed after 0.114 seconds.
+◊ Test decorDragFollowAndClickInvariant() started.
+√ Test decorDragFollowAndClickInvariant() passed after 0.120 seconds.
+√ Suite DecorInteractionTests passed after 0.235 seconds.
+◊ Suite DecorInteractionUnitTests started.
+◊ Test dragFromSlotFollowsPointerAndAttachesToLedge() started.
+√ Test dragFromSlotFollowsPointerAndAttachesToLedge() passed after 0.001 seconds.
+◊ Test clickOnSlotCreatesNothing() started.
+√ Test clickOnSlotCreatesNothing() passed after 0.001 seconds.
+◊ Test slotAtLimitShakesAndSwallowsGesture() started.
+√ Test slotAtLimitShakesAndSwallowsGesture() passed after 0.005 seconds.
+◊ Test freshDecorReleasedOnToolboxIsDiscardedWithoutEvents() started.
+√ Test freshDecorReleasedOnToolboxIsDiscardedWithoutEvents() passed after 0.001 seconds.
+◊ Test releaseInAirFallsAndWritesPlacedOnceOnLanding() started.
+√ Test releaseInAirFallsAndWritesPlacedOnceOnLanding() passed after 0.005 seconds.
+◊ Test clickOnPlacedDecorChangesNothing() started.
+√ Test clickOnPlacedDecorChangesNothing() passed after 0.001 seconds.
+◊ Test draggedDecorKeepsGrabOffsetAndMovesToGround() started.
+√ Test draggedDecorKeepsGrabOffsetAndMovesToGround() passed after 0.004 seconds.
+◊ Test placedDecorReturnedToToolboxIsRemoved() started.
+√ Test placedDecorReturnedToToolboxIsRemoved() passed after 0.001 seconds.
+◊ Test residentBeatsDecorAndDecorBeatsToolbox() started.
+√ Test residentBeatsDecorAndDecorBeatsToolbox() passed after 0.001 seconds.
+√ Suite DecorInteractionUnitTests passed after 0.018 seconds.
+◊ Suite DecorRulesTests started.
+◊ Test decorReleaseMatchesReference() started.
+√ Test decorReleaseMatchesReference() passed after 0.124 seconds.
+√ Suite DecorRulesTests passed after 0.125 seconds.
+◊ Suite DecorRulesUnitTests started.
+◊ Test distanceToRect() started.
+√ Test distanceToRect() passed after 0.001 seconds.
+◊ Test toolboxReturnWinsOverSnap() started.
+√ Test toolboxReturnWinsOverSnap() passed after 0.001 seconds.
+◊ Test snapsToLedgeAndPlank() started.
+√ Test snapsToLedgeAndPlank() passed after 0.001 seconds.
+◊ Test picksNearestThenHigher() started.
+√ Test picksNearestThenHigher() passed after 0.001 seconds.
+◊ Test fallsWhenNothingWithinSnapDistance() started.
+√ Test fallsWhenNothingWithinSnapDistance() passed after 0.001 seconds.
+◊ Test freeChair() started.
+√ Test freeChair() passed after 0.001 seconds.
+√ Suite DecorRulesUnitTests passed after 0.002 seconds.
+◊ Suite DecorUnitTests started.
+◊ Test decorTypeOrderIsChairThenLamp() started.
+√ Test decorTypeOrderIsChairThenLamp() passed after 0.001 seconds.
+◊ Test unlockReturnsTrueOnlyWhenNewAndNeverShrinks() started.
+√ Test unlockReturnsTrueOnlyWhenNewAndNeverShrinks() passed after 0.001 seconds.
+◊ Test makeDecorCreatesFreshDraggedAndRespectsMax() started.
+√ Test makeDecorCreatesFreshDraggedAndRespectsMax() passed after 0.001 seconds.
+◊ Test markPlacedAssignsIncreasingSeq() started.
+√ Test markPlacedAssignsIncreasingSeq() passed after 0.001 seconds.
+◊ Test removedDecorFreesCapacityWithoutReusingID() started.
+√ Test removedDecorFreesCapacityWithoutReusingID() passed after 0.001 seconds.
+√ Suite DecorUnitTests passed after 0.001 seconds.
+◊ Suite DecorWorldTests started.
+◊ Test decorFollowsHidesFallsAndNeverFloats() started.
+√ Test decorFollowsHidesFallsAndNeverFloats() passed after 1.136 seconds.
+◊ Test decorsDoNotAffectNavGraph() started.
+√ Test decorsDoNotAffectNavGraph() passed after 3.414 seconds.
+√ Suite DecorWorldTests passed after 4.551 seconds.
+◊ Suite DemoScenarioTests started.
+◊ Test demoFlowCompletes() started.
+√ Test demoFlowCompletes() passed after 0.249 seconds.
+◊ Test demoFlowIsDeterministicAcrossRuns() started.
+√ Test demoFlowIsDeterministicAcrossRuns() passed after 0.903 seconds.
+◊ Test demoFlowSurvivesHidingHomeWindow(_:) started.
+◊ Test case passing 1 argument plan → hide [1] at waiting to demoFlowSurvivesHidingHomeWindow(_:) started.
+◊ Test case passing 1 argument plan → hide [1, 2] at travel to demoFlowSurvivesHidingHomeWindow(_:) started.
+◊ Test case passing 1 argument plan → hide [2] at planting to demoFlowSurvivesHidingHomeWindow(_:) started.
+◊ Test case passing 1 argument plan → hide [1, 2] at growing to demoFlowSurvivesHidingHomeWindow(_:) started.
+◊ Test case passing 1 argument plan → hide [2] at returnGift to demoFlowSurvivesHidingHomeWindow(_:) started.
+√ Test demoFlowSurvivesHidingHomeWindow(_:) with 5 test cases passed after 1.304 seconds.
+√ Suite DemoScenarioTests passed after 2.457 seconds.
+◊ Suite DeterminismTests started.
+◊ Test sameSeedSameInputsGiveSameSequences() started.
+√ Test sameSeedSameInputsGiveSameSequences() passed after 2.343 seconds.
+◊ Test scenariosProduceWishesActivitiesAndInteractions() started.
+√ Test scenariosProduceWishesActivitiesAndInteractions() passed after 0.189 seconds.
+√ Suite DeterminismTests passed after 2.533 seconds.
+◊ Suite DiaryBatchUnitTests started.
+◊ Test catchUpSkipsTodayAndExisting() started.
+√ Test catchUpSkipsTodayAndExisting() passed after 0.017 seconds.
+◊ Test dayChangedOnlyWritesEndedDay() started.
+√ Test dayChangedOnlyWritesEndedDay() passed after 0.001 seconds.
+◊ Test todayUsesEventsUpToNowAndIgnoresExisting() started.
+√ Test todayUsesEventsUpToNowAndIgnoresExisting() passed after 0.001 seconds.
+◊ Test runTodayReplacesAndKeepsOthers() started.
+√ Test runTodayReplacesAndKeepsOthers() passed after 0.018 seconds.
+◊ Test runCatchUpIsIdempotent() started.
+√ Test runCatchUpIsIdempotent() passed after 0.013 seconds.
+◊ Test runDropsEntriesWhenAppendFails() started.
+√ Test runDropsEntriesWhenAppendFails() passed after 0.003 seconds.
+◊ Test displayOrderNewestFirstThenResident() started.
+√ Test displayOrderNewestFirstThenResident() passed after 0.001 seconds.
+◊ Test configRequiresDiarySwitchAndValidSettings() started.
+√ Test configRequiresDiarySwitchAndValidSettings() passed after 0.001 seconds.
+√ Suite DiaryBatchUnitTests passed after 0.056 seconds.
+◊ Suite DiaryExampleTests started.
+◊ Test failingFakeClientYieldsTemplateEntry() started.
+√ Test failingFakeClientYieldsTemplateEntry() passed after 0.001 seconds.
+◊ Test batchFallsBackPerResident() started.
+√ Test batchFallsBackPerResident() passed after 0.001 seconds.
+◊ Test chaseSentencesInTemplateDiary() started.
+√ Test chaseSentencesInTemplateDiary() passed after 0.001 seconds.
+◊ Test writeFailureDropsEntryAndKeepsExistingLines() started.
+√ Test writeFailureDropsEntryAndKeepsExistingLines() passed after 0.017 seconds.
+◊ Test writeTodayUsesOnlyTodayEventsAndReplaces() started.
+√ Test writeTodayUsesOnlyTodayEventsAndReplaces() passed after 0.019 seconds.
+√ Suite DiaryExampleTests passed after 0.037 seconds.
+◊ Suite DiaryStoreTests started.
+◊ Test diaryCodecRoundTripIsSingleLine() started.
+√ Test diaryCodecRoundTripIsSingleLine() passed after 0.033 seconds.
+◊ Test entriesSkipBadLinesAndKeepLastPerKey() started.
+√ Test entriesSkipBadLinesAndKeepLastPerKey() passed after 0.325 seconds.
+√ Suite DiaryStoreTests passed after 0.359 seconds.
+◊ Suite DiaryTemplateTests started.
+◊ Test templateDiaryIsDeterministicAndOrdered() started.
+√ Test templateDiaryIsDeterministicAndOrdered() passed after 0.079 seconds.
+◊ Test diaryTextIsTruncatedPrefix() started.
+√ Test diaryTextIsTruncatedPrefix() passed after 0.012 seconds.
+√ Suite DiaryTemplateTests passed after 0.092 seconds.
+◊ Suite DiaryUnitTests started.
+◊ Test localDateFollowsTimeZone() started.
+√ Test localDateFollowsTimeZone() passed after 0.001 seconds.
+◊ Test rangeIsHalfOpenDay() started.
+√ Test rangeIsHalfOpenDay() passed after 0.001 seconds.
+◊ Test localDateEncodesAsString() started.
+√ Test localDateEncodesAsString() passed after 0.001 seconds.
+◊ Test encodeLineIsSortedSingleLine() started.
+√ Test encodeLineIsSortedSingleLine() passed after 0.001 seconds.
+◊ Test entriesSkipBadLinesAndKeepLast() started.
+√ Test entriesSkipBadLinesAndKeepLast() passed after 0.001 seconds.
+◊ Test missingFileYieldsNoEntries() started.
+√ Test missingFileYieldsNoEntries() passed after 0.001 seconds.
+◊ Test fileStorageAppendsAndKeepsExistingLines() started.
+√ Test fileStorageAppendsAndKeepsExistingLines() passed after 0.012 seconds.
+◊ Test appendAfterTruncatedLineStartsNewLine() started.
+√ Test appendAfterTruncatedLineStartsNewLine() passed after 0.024 seconds.
+◊ Test appendFailureReturnsFalse() started.
+√ Test appendFailureReturnsFalse() passed after 0.012 seconds.
+◊ Test parseSkipsBadAndIncompleteLines() started.
+√ Test parseSkipsBadAndIncompleteLines() passed after 0.001 seconds.
+√ Suite DiaryUnitTests passed after 0.052 seconds.
+◊ Suite DiaryWriterPropertyTests started.
+◊ Test relevantSelectsValidRecordsOfDateAndResidentInFileOrder() started.
+√ Test relevantSelectsValidRecordsOfDateAndResidentInFileOrder() passed after 0.275 seconds.
+√ Suite DiaryWriterPropertyTests passed after 0.275 seconds.
+◊ Suite DiaryPendingPropertyTests started.
+◊ Test pendingReturnsEachMissingPastKeyWithRelevantEventsOnce() started.
+√ Test pendingReturnsEachMissingPastKeyWithRelevantEventsOnce() passed after 0.035 seconds.
+√ Suite DiaryPendingPropertyTests passed after 0.036 seconds.
+◊ Suite DiaryWriterUnitTests started.
+◊ Test chaseSentencesByRoleAndOutcome() started.
+√ Test chaseSentencesByRoleAndOutcome() passed after 0.001 seconds.
+◊ Test thoughtShownAndUnrelatedRecordsGiveNoSentence() started.
+√ Test thoughtShownAndUnrelatedRecordsGiveNoSentence() passed after 0.001 seconds.
+◊ Test noTemplateSentenceContainsForbiddenWords() started.
+√ Test noTemplateSentenceContainsForbiddenWords() passed after 0.031 seconds.
+◊ Test relevantFiltersByDateAndResidentKeepingOrder() started.
+√ Test relevantFiltersByDateAndResidentKeepingOrder() passed after 0.001 seconds.
+◊ Test pendingSkipsTodayAndExisting() started.
+√ Test pendingSkipsTodayAndExisting() passed after 0.001 seconds.
+◊ Test writeUsesTemplateWithoutConfigAndTruncates() started.
+√ Test writeUsesTemplateWithoutConfigAndTruncates() passed after 0.001 seconds.
+◊ Test writeFallsBackToTemplateOnFailureAndUsesLLMOnSuccess() started.
+√ Test writeFallsBackToTemplateOnFailureAndUsesLLMOnSuccess() passed after 0.001 seconds.
+√ Suite DiaryWriterUnitTests passed after 0.033 seconds.
+◊ Suite DisabledLLMTests started.
+◊ Test thoughtsGatedSendNoRequests() started.
+√ Test thoughtsGatedSendNoRequests() passed after 1.411 seconds.
+◊ Test diaryGatedSendsNoRequests() started.
+√ Test diaryGatedSendsNoRequests() passed after 0.049 seconds.
+√ Suite DisabledLLMTests passed after 1.461 seconds.
+◊ Suite DisplayChangeTests started.
+◊ Test groundObjectsOutsideNewGroundMoveFullyOnScreen() started.
+√ Test groundObjectsOutsideNewGroundMoveFullyOnScreen() passed after 0.001 seconds.
+◊ Test dockMovingLeftPushesGroundObjectsRight() started.
+√ Test dockMovingLeftPushesGroundObjectsRight() passed after 0.001 seconds.
+◊ Test windowAttachedObjectsKeepOffset() started.
+√ Test windowAttachedObjectsKeepOffset() passed after 0.001 seconds.
+◊ Test fallingObjectXClampedToNewGround() started.
+√ Test fallingObjectXClampedToNewGround() passed after 0.005 seconds.
+◊ Test clampGroundXHandlesNarrowGround() started.
+√ Test clampGroundXHandlesNarrowGround() passed after 0.001 seconds.
+√ Suite DisplayChangeTests passed after 0.007 seconds.
+◊ Suite EventCodecUnitTests started.
+◊ Test exactlyTwentyFiveEventTypes() started.
+√ Test exactlyTwentyFiveEventTypes() passed after 0.001 seconds.
+◊ Test encodesFiveKeysWithNullsAndEmptyDetail() started.
+√ Test encodesFiveKeysWithNullsAndEmptyDetail() passed after 0.001 seconds.
+◊ Test utcUsesNumericOffset() started.
+√ Test utcUsesNumericOffset() passed after 0.001 seconds.
+◊ Test roundTripWithSpecialCharactersStaysOneLine() started.
+√ Test roundTripWithSpecialCharactersStaysOneLine() passed after 0.001 seconds.
+◊ Test decodeRejectsMissingOrExtraKeys() started.
+√ Test decodeRejectsMissingOrExtraKeys() passed after 0.003 seconds.
+√ Suite EventCodecUnitTests passed after 0.005 seconds.
+◊ Suite EventLogTests started.
+◊ Test eventCodecRoundTrip() started.
+√ Test eventCodecRoundTrip() passed after 0.095 seconds.
+◊ Test eventAppendPreservesOrder() started.
+√ Test eventAppendPreservesOrder() passed after 3.234 seconds.
+◊ Test appendCreatesMissingDirectoriesAndFile() started.
+√ Test appendCreatesMissingDirectoriesAndFile() passed after 0.016 seconds.
+◊ Test appendFailureWhenDirectoryPathIsAFileIsSwallowed() started.
+√ Test appendFailureWhenDirectoryPathIsAFileIsSwallowed() passed after 0.022 seconds.
+◊ Test appendFailureInReadOnlyDirectoryIsSwallowedAndLaterAppendsRetry() started.
+√ Test appendFailureInReadOnlyDirectoryIsSwallowedAndLaterAppendsRetry() passed after 0.001 seconds.
+◊ Test sinkConstructionTouchesNothing() started.
+√ Test sinkConstructionTouchesNothing() passed after 0.002 seconds.
+◊ Test windowEventsWriteOnlyAppNameToFile() started.
+√ Test windowEventsWriteOnlyAppNameToFile() passed after 0.008 seconds.
+√ Suite EventLogTests passed after 3.381 seconds.
+◊ Suite EventLogV2ConsistencyTests started.
+◊ Test eventLogIsConsistentWithStateTransitions() started.
+√ Test eventLogIsConsistentWithStateTransitions() passed after 3.538 seconds.
+√ Suite EventLogV2ConsistencyTests passed after 3.538 seconds.
+◊ Suite EventLogV2Tests started.
+◊ Test eventTypeHas25Cases() started.
+√ Test eventTypeHas25Cases() passed after 0.001 seconds.
+◊ Test eventCodecRoundTripCoversV2Types() started.
+√ Test eventCodecRoundTripCoversV2Types() passed after 0.100 seconds.
+◊ Test trickyAppNameAndThoughtRoundTrip() started.
+√ Test trickyAppNameAndThoughtRoundTrip() passed after 0.001 seconds.
+√ Suite EventLogV2Tests passed after 0.101 seconds.
+◊ Suite FileSaveStoreUnitTests started.
+◊ Test missingFileReportsMissing() started.
+√ Test missingFileReportsMissing() passed after 0.001 seconds.
+◊ Test saveCreatesDirectoryAndRoundTrips() started.
+√ Test saveCreatesDirectoryAndRoundTrips() passed after 0.025 seconds.
+◊ Test corruptFileIsBackedUpWithContentKept() started.
+√ Test corruptFileIsBackedUpWithContentKept() passed after 0.018 seconds.
+◊ Test versionMismatchIsBackedUp() started.
+√ Test versionMismatchIsBackedUp() passed after 0.011 seconds.
+◊ Test repeatedBackupsInSameSecondDoNotOverwrite() started.
+√ Test repeatedBackupsInSameSecondDoNotOverwrite() passed after 0.027 seconds.
+◊ Test failedWriteLeavesOriginalIntact() started.
+√ Test failedWriteLeavesOriginalIntact() passed after 0.001 seconds.
+√ Suite FileSaveStoreUnitTests passed after 0.083 seconds.
+◊ Suite FlowerWishTests started.
+◊ Test fastForward() started.
+√ Test fastForward() passed after 0.008 seconds.
+◊ Test fastForwardFromPotSurvivesRounding(bloomDuration:) started.
+◊ Test case passing 1 argument bloomDuration → 1.0000000000000002 to fastForwardFromPotSurvivesRounding(bloomDuration:) started.
+◊ Test case passing 1 argument bloomDuration → 369.83 to fastForwardFromPotSurvivesRounding(bloomDuration:) started.
+√ Test fastForwardFromPotSurvivesRounding(bloomDuration:) with 2 test cases passed after 0.001 seconds.
+◊ Test fastForwardEndsRoundIntervalDespiteRounding(roundInterval:) started.
+◊ Test case passing 1 argument roundInterval → 1.0000000000000002 to fastForwardEndsRoundIntervalDespiteRounding(roundInterval:) started.
+◊ Test case passing 1 argument roundInterval → 369.83 to fastForwardEndsRoundIntervalDespiteRounding(roundInterval:) started.
+√ Test fastForwardEndsRoundIntervalDespiteRounding(roundInterval:) with 2 test cases passed after 0.001 seconds.
+◊ Test flowerGiverRotation() started.
+√ Test flowerGiverRotation() passed after 1.354 seconds.
+√ Suite FlowerWishTests passed after 1.363 seconds.
+◊ Suite FullscreenDetectorTests started.
+◊ Test frontWindowCoveringFullFrameIsFullscreen() started.
+√ Test frontWindowCoveringFullFrameIsFullscreen() passed after 0.001 seconds.
+◊ Test subPointRoundingIsTolerated() started.
+√ Test subPointRoundingIsTolerated() passed after 0.001 seconds.
+◊ Test zoomedWindowBelowMenuBarIsNotFullscreen() started.
+√ Test zoomedWindowBelowMenuBarIsNotFullscreen() passed after 0.001 seconds.
+◊ Test fullFrameWindowOfOtherAppDoesNotCount() started.
+√ Test fullFrameWindowOfOtherAppDoesNotCount() passed after 0.001 seconds.
+◊ Test nonNormalLayerTransparentOwnOrUnknownFrontAreIgnored() started.
+√ Test nonNormalLayerTransparentOwnOrUnknownFrontAreIgnored() passed after 0.001 seconds.
+√ Suite FullscreenDetectorTests passed after 0.001 seconds.
+◊ Suite GeometryTests started.
+◊ Test rectDerivedEdges() started.
+√ Test rectDerivedEdges() passed after 0.001 seconds.
+◊ Test groundYIsVisibleFrameBottom() started.
+√ Test groundYIsVisibleFrameBottom() passed after 0.001 seconds.
+◊ Test subtractNoCuts() started.
+√ Test subtractNoCuts() passed after 0.001 seconds.
+◊ Test subtractMiddleCut() started.
+√ Test subtractMiddleCut() passed after 0.001 seconds.
+◊ Test subtractOverlappingUnsortedCuts() started.
+√ Test subtractOverlappingUnsortedCuts() passed after 0.001 seconds.
+◊ Test subtractFullCoverYieldsEmpty() started.
+√ Test subtractFullCoverYieldsEmpty() passed after 0.001 seconds.
+◊ Test subtractDropsZeroLengthPieces() started.
+√ Test subtractDropsZeroLengthPieces() passed after 0.001 seconds.
+◊ Test tunableDefaults() started.
+√ Test tunableDefaults() passed after 0.001 seconds.
+√ Suite GeometryTests passed after 0.001 seconds.
+◊ Suite GrowthTests started.
+◊ Test growthMonotonicAndTimeOnly() started.
+√ Test growthMonotonicAndTimeOnly() passed after 0.007 seconds.
+√ Suite GrowthTests passed after 0.007 seconds.
+◊ Suite "Growth 单元测试" started.
+◊ Test "阶段边界：0.5B 为 sprout，B 为 bloom，负时长为 pot" started.
+√ Test "阶段边界：0.5B 为 sprout，B 为 bloom，负时长为 pot" passed after 0.001 seconds.
+◊ Test "advance 报告新阶段，时钟回拨不倒退" started.
+√ Test "advance 报告新阶段，时钟回拨不倒退" passed after 0.001 seconds.
+◊ Test "还没种下的花不生长" started.
+√ Test "还没种下的花不生长" passed after 0.001 seconds.
+◊ Test "快进每次只前进一个阶段，并从该阶段起点继续计时" started.
+√ Test "快进每次只前进一个阶段，并从该阶段起点继续计时" passed after 0.001 seconds.
+◊ Test "时钟回拨后快进仍从已达阶段前进" started.
+√ Test "时钟回拨后快进仍从已达阶段前进" passed after 0.001 seconds.
+√ Suite "Growth 单元测试" passed after 0.001 seconds.
+◊ Suite InteractionControllerUnitTests started.
+◊ Test clickOnToolboxCreatesNothing() started.
+√ Test clickOnToolboxCreatesNothing() passed after 0.001 seconds.
+◊ Test greenDropPlacesPlankRedDropFalls() started.
+√ Test greenDropPlacesPlankRedDropFalls() passed after 0.001 seconds.
+◊ Test draggingLoosePlankKeepsGrabOffset() started.
+√ Test draggingLoosePlankKeepsGrabOffset() passed after 0.001 seconds.
+◊ Test dragOnResidentIsSwallowed() started.
+√ Test dragOnResidentIsSwallowed() passed after 0.001 seconds.
+◊ Test pokeJumpsOnlyInAllowedStatesAndRepokeResetsBubble() started.
+√ Test pokeJumpsOnlyInAllowedStatesAndRepokeResetsBubble() passed after 0.001 seconds.
+◊ Test clickOnResidentPokes() started.
+√ Test clickOnResidentPokes() passed after 0.001 seconds.
+√ Suite InteractionControllerUnitTests passed after 0.001 seconds.
+◊ Suite InteractionTests started.
+◊ Test pokeDoesNotChangeResidentBehavior() started.
+√ Test pokeDoesNotChangeResidentBehavior() passed after 0.020 seconds.
+◊ Test hitTestMatchesBoundingRectsAndPriority() started.
+√ Test hitTestMatchesBoundingRectsAndPriority() passed after 0.005 seconds.
+◊ Test gestureClassificationByMaxDisplacement() started.
+√ Test gestureClassificationByMaxDisplacement() passed after 0.008 seconds.
+◊ Test releaseResultMatchesPreview() started.
+√ Test releaseResultMatchesPreview() passed after 0.070 seconds.
+√ Suite InteractionTests passed after 0.105 seconds.
+◊ Suite ItemReleasePropertyTests started.
+◊ Test itemRelease() started.
+√ Test itemRelease() passed after 0.027 seconds.
+√ Suite ItemReleasePropertyTests passed after 0.027 seconds.
+◊ Suite NoFloatingInvariantTests started.
+◊ Test noFloatingObjects() started.
+√ Test noFloatingObjects() passed after 3.365 seconds.
+√ Suite NoFloatingInvariantTests passed after 3.366 seconds.
+◊ Suite ItemDragUnitTests started.
+◊ Test releaseAttachesToLedgeWithinSnapDistance() started.
+√ Test releaseAttachesToLedgeWithinSnapDistance() passed after 0.001 seconds.
+◊ Test releasePicksNearestLedgeBelow() started.
+√ Test releasePicksNearestLedgeBelow() passed after 0.001 seconds.
+◊ Test releaseOverCoveredLedgeFalls() started.
+√ Test releaseOverCoveredLedgeFalls() passed after 0.001 seconds.
+◊ Test releaseOffScreenClampsX() started.
+√ Test releaseOffScreenClampsX() passed after 0.001 seconds.
+◊ Test dragGroundItemKeepsGrabOffsetAndAttachesOnRelease() started.
+√ Test dragGroundItemKeepsGrabOffsetAndAttachesOnRelease() passed after 0.016 seconds.
+◊ Test releaseWithoutLedgeDrops() started.
+√ Test releaseWithoutLedgeDrops() passed after 0.001 seconds.
+◊ Test heldItemIgnoresPressAndDrag() started.
+√ Test heldItemIgnoresPressAndDrag() passed after 0.001 seconds.
+◊ Test engineDragsGroundItemAndBlocksPickup() started.
+√ Test engineDragsGroundItemAndBlocksPickup() passed after 0.001 seconds.
+√ Suite ItemDragUnitTests passed after 0.019 seconds.
+◊ Suite ItemEngineTests started.
+◊ Test ledgeItemFollowsWindowMove() started.
+√ Test ledgeItemFollowsWindowMove() passed after 0.001 seconds.
+◊ Test ledgeItemClampsWhenWindowShrinks() started.
+√ Test ledgeItemClampsWhenWindowShrinks() passed after 0.001 seconds.
+◊ Test fullyCoveredLedgeDropsItemToLowerLedge() started.
+√ Test fullyCoveredLedgeDropsItemToLowerLedge() passed after 0.002 seconds.
+◊ Test closingWindowDropsItemToGround() started.
+√ Test closingWindowDropsItemToGround() passed after 0.001 seconds.
+◊ Test hiddenWindowKeepsItemAndClosedWhileHiddenFallsFromLastVisible() started.
+√ Test hiddenWindowKeepsItemAndClosedWhileHiddenFallsFromLastVisible() passed after 0.001 seconds.
+◊ Test failingPlankDropsItemOnIt() started.
+√ Test failingPlankDropsItemOnIt() passed after 0.001 seconds.
+◊ Test fallingItemLandsOnPlacedPlank() started.
+√ Test fallingItemLandsOnPlacedPlank() passed after 0.001 seconds.
+◊ Test heldItemFallsWithResidentWhenWindowCloses() started.
+√ Test heldItemFallsWithResidentWhenWindowCloses() passed after 0.001 seconds.
+◊ Test debugGiveFlowerGivesPotOnlyWhenEmptyHanded() started.
+√ Test debugGiveFlowerGivesPotOnlyWhenEmptyHanded() passed after 0.001 seconds.
+◊ Test debugGiveFlowerKeepsExistingFruit() started.
+√ Test debugGiveFlowerKeepsExistingFruit() passed after 0.001 seconds.
+√ Suite ItemEngineTests passed after 0.010 seconds.
+◊ Suite ItemUnitTests started.
+◊ Test flowerPotStartsAsUnplantedPot() started.
+√ Test flowerPotStartsAsUnplantedPot() passed after 0.001 seconds.
+◊ Test growthStageOrderAndAssetKeys() started.
+√ Test growthStageOrderAndAssetKeys() passed after 0.001 seconds.
+◊ Test residentHoldsAtMostOneItem() started.
+√ Test residentHoldsAtMostOneItem() passed after 0.001 seconds.
+◊ Test heldOrDraggedItemCannotBeTakenByAnother() started.
+√ Test heldOrDraggedItemCannotBeTakenByAnother() passed after 0.001 seconds.
+◊ Test releasePlacesItemAndClearsHolder() started.
+√ Test releasePlacesItemAndClearsHolder() passed after 0.001 seconds.
+◊ Test heldItemFollowsResidentThroughHangFallAndLanding() started.
+√ Test heldItemFollowsResidentThroughHangFallAndLanding() passed after 0.008 seconds.
+◊ Test wanderingWithItemIsCarryingAtCarrySpeed() started.
+√ Test wanderingWithItemIsCarryingAtCarrySpeed() passed after 0.001 seconds.
+√ Suite ItemUnitTests passed after 0.010 seconds.
+◊ Suite LLMClientUnitTests started.
+◊ Test configTextNeverContainsAPIKey() started.
+√ Test configTextNeverContainsAPIKey() passed after 0.001 seconds.
+◊ Test fakeFollowsScriptThenRepeatsLast() started.
+√ Test fakeFollowsScriptThenRepeatsLast() passed after 0.001 seconds.
+◊ Test fakeRecordsPayloadsInOrder() started.
+√ Test fakeRecordsPayloadsInOrder() passed after 0.001 seconds.
+◊ Test emptyScriptFailsWithTransport() started.
+√ Test emptyScriptFailsWithTransport() passed after 0.001 seconds.
+◊ Test clientIsUsableThroughProtocol() started.
+√ Test clientIsUsableThroughProtocol() passed after 0.001 seconds.
+√ Suite LLMClientUnitTests passed after 0.001 seconds.
+◊ Suite LLMSettingsModelUnitTests started.
+◊ Test startsOffAndEmptyWithoutSavedSettings() started.
+√ Test startsOffAndEmptyWithoutSavedSettings() passed after 0.001 seconds.
+◊ Test inputsAreTruncatedToLimits() started.
+√ Test inputsAreTruncatedToLimits() passed after 0.002 seconds.
+◊ Test togglesCannotOpenWhileIncompleteAndCloseWhenFieldCleared() started.
+√ Test togglesCannotOpenWhileIncompleteAndCloseWhenFieldCleared() passed after 0.001 seconds.
+◊ Test disclosureIsShownUntilConfirmedThenRemembered() started.
+√ Test disclosureIsShownUntilConfirmedThenRemembered() passed after 0.001 seconds.
+◊ Test disclosureMessageListsOnlyWhitelistedItems() started.
+√ Test disclosureMessageListsOnlyWhitelistedItems() passed after 0.001 seconds.
+◊ Test editsAreSavedWithinOneSecondAndSurviveRestart() started.
+√ Test editsAreSavedWithinOneSecondAndSurviveRestart() passed after 0.613 seconds.
+◊ Test keychainReadFailureDisablesTogglesAndShowsHint() started.
+√ Test keychainReadFailureDisablesTogglesAndShowsHint() passed after 0.015 seconds.
+◊ Test keychainWriteFailureKeepsKeyOutOfOtherStoresAndClosesToggles() started.
+√ Test keychainWriteFailureKeepsKeyOutOfOtherStoresAndClosesToggles() passed after 0.024 seconds.
+◊ Test changeHandlersSeeNewValuesImmediately() started.
+√ Test changeHandlersSeeNewValuesImmediately() passed after 0.001 seconds.
+√ Suite LLMSettingsModelUnitTests passed after 0.661 seconds.
+◊ Suite LLMSettingsTests started.
+◊ Test llmSettingsValidation() started.
+√ Test llmSettingsValidation() passed after 0.057 seconds.
+◊ Test llmSettingsRoundTrip() started.
+√ Test llmSettingsRoundTrip() passed after 5.098 seconds.
+√ Suite LLMSettingsTests passed after 5.156 seconds.
+◊ Suite LLMSettingsUnitTests started.
+◊ Test defaultsAreOffAndEmpty() started.
+√ Test defaultsAreOffAndEmpty() passed after 0.001 seconds.
+◊ Test validSettingsProduceTrimmedConfig() started.
+√ Test validSettingsProduceTrimmedConfig() passed after 0.001 seconds.
+◊ Test blankFieldsAreReported() started.
+√ Test blankFieldsAreReported() passed after 0.001 seconds.
+◊ Test invalidEndpoints(_:) started.
+◊ Test case passing 1 argument endpoint → "api.example.com" to invalidEndpoints(_:) started.
+◊ Test case passing 1 argument endpoint → "ftp://example.com/x" to invalidEndpoints(_:) started.
+◊ Test case passing 1 argument endpoint → "http://" to invalidEndpoints(_:) started.
+◊ Test case passing 1 argument endpoint → "https:///path" to invalidEndpoints(_:) started.
+◊ Test case passing 1 argument endpoint → "http:example.com" to invalidEndpoints(_:) started.
+◊ Test case passing 1 argument endpoint → "://x" to invalidEndpoints(_:) started.
+√ Test invalidEndpoints(_:) with 6 test cases passed after 0.001 seconds.
+◊ Test acceptedEndpoints(_:) started.
+◊ Test case passing 1 argument endpoint → "http://localhost:11434/v1/chat/completions" to acceptedEndpoints(_:) started.
+◊ Test case passing 1 argument endpoint → "HTTPS://Example.com" to acceptedEndpoints(_:) started.
+√ Test acceptedEndpoints(_:) with 2 test cases passed after 0.001 seconds.
+◊ Test keychainFailureCountsAsMissingKey() started.
+√ Test keychainFailureCountsAsMissingKey() passed after 0.001 seconds.
+◊ Test fileStoreRoundTripsAndOmitsKey() started.
+√ Test fileStoreRoundTripsAndOmitsKey() passed after 0.014 seconds.
+◊ Test fileStoreReturnsDefaultsOnCorruptFile() started.
+√ Test fileStoreReturnsDefaultsOnCorruptFile() passed after 0.005 seconds.
+◊ Test inMemorySecretStore() started.
+√ Test inMemorySecretStore() passed after 0.001 seconds.
+√ Suite LLMSettingsUnitTests passed after 0.022 seconds.
+◊ Suite LLMValidationPropertyTests started.
+◊ Test validateRejectsExactlyBlankText() started.
+√ Test validateRejectsExactlyBlankText() passed after 0.006 seconds.
+◊ Test validateKeepsFailures() started.
+√ Test validateKeepsFailures() passed after 0.001 seconds.
+√ Suite LLMValidationPropertyTests passed after 0.007 seconds.
+◊ Suite LLMTimeoutUnitTests started.
+◊ Test slowOperationTimesOut() started.
+√ Test slowOperationTimesOut() passed after 0.053 seconds.
+◊ Test fastOperationWinsOverTimeout() started.
+√ Test fastOperationWinsOverTimeout() passed after 0.001 seconds.
+◊ Test fastFailurePassesThrough() started.
+√ Test fastFailurePassesThrough() passed after 0.001 seconds.
+√ Suite LLMTimeoutUnitTests passed after 0.054 seconds.
+◊ Suite LadderEngineTests started.
+◊ Test validLadderStaysPlacedAndJoinsNavAndView() started.
+√ Test validLadderStaysPlacedAndJoinsNavAndView() passed after 0.001 seconds.
+◊ Test bottomFollowsTopWhenWindowMoves() started.
+√ Test bottomFollowsTopWhenWindowMoves() passed after 0.001 seconds.
+◊ Test tooLongLadderFailsAndLandsOnGround() started.
+√ Test tooLongLadderFailsAndLandsOnGround() passed after 0.004 seconds.
+◊ Test closingTopWindowFailsLadder() started.
+√ Test closingTopWindowFailsLadder() passed after 0.001 seconds.
+◊ Test hiddenTopWindowKeepsLadderButHidesIt() started.
+√ Test hiddenTopWindowKeepsLadderButHidesIt() passed after 0.001 seconds.
+◊ Test residentClimbsLadderToReachTarget() started.
+√ Test residentClimbsLadderToReachTarget() passed after 0.050 seconds.
+◊ Test climbingResidentFallsWithoutHangingWhenLadderFails() started.
+√ Test climbingResidentFallsWithoutHangingWhenLadderFails() passed after 0.031 seconds.
+◊ Test closingWindowDropsClimbingResident() started.
+√ Test closingWindowDropsClimbingResident() passed after 0.026 seconds.
+◊ Test looseLadderOnLedgeFollowsWindowAndFallsOnClose() started.
+√ Test looseLadderOnLedgeFollowsWindowAndFallsOnClose() passed after 0.003 seconds.
+√ Suite LadderEngineTests passed after 0.117 seconds.
+◊ Suite LadderInteractionUnitTests started.
+◊ Test greenDropPlacesLadder() started.
+√ Test greenDropPlacesLadder() passed after 0.001 seconds.
+◊ Test redDropFallsFromTop() started.
+√ Test redDropFallsFromTop() passed after 0.001 seconds.
+◊ Test noLedgeFollowsPointerRed() started.
+√ Test noLedgeFollowsPointerRed() passed after 0.001 seconds.
+◊ Test clickCreatesNothing() started.
+√ Test clickCreatesNothing() passed after 0.001 seconds.
+◊ Test dragLooseLadderAndReplace() started.
+√ Test dragLooseLadderAndReplace() passed after 0.001 seconds.
+◊ Test climbsLadderToLedge() started.
+√ Test climbsLadderToLedge() passed after 0.001 seconds.
+◊ Test ladderGoneMidClimbFalls() started.
+√ Test ladderGoneMidClimbFalls() passed after 0.001 seconds.
+√ Suite LadderInteractionUnitTests passed after 0.002 seconds.
+◊ Suite LadderRulesTests started.
+◊ Test ladderPreviewMatchesReference() started.
+√ Test ladderPreviewMatchesReference() passed after 0.026 seconds.
+◊ Test placedLadderTracksReferenceUnderWindowOps() started.
+√ Test placedLadderTracksReferenceUnderWindowOps() passed after 0.057 seconds.
+◊ Test ladderValidityBoundary() started.
+√ Test ladderValidityBoundary() passed after 0.001 seconds.
+√ Suite LadderRulesTests passed after 0.084 seconds.
+◊ Suite LadderUnitTests started.
+◊ Test snapTopClampsPointerXToNearestLedge() started.
+√ Test snapTopClampsPointerXToNearestLedge() passed after 0.001 seconds.
+◊ Test bottomIsFirstLedgeOrGroundBelow() started.
+√ Test bottomIsFirstLedgeOrGroundBelow() passed after 0.001 seconds.
+◊ Test previewValidityByLength() started.
+√ Test previewValidityByLength() passed after 0.001 seconds.
+◊ Test placedLadderValidityAndRefresh() started.
+√ Test placedLadderValidityAndRefresh() passed after 0.001 seconds.
+◊ Test topLedgeCoveredInvalidates() started.
+√ Test topLedgeCoveredInvalidates() passed after 0.001 seconds.
+◊ Test navGraphGetsBidirectionalLadderEdgesAndLookup() started.
+√ Test navGraphGetsBidirectionalLadderEdgesAndLookup() passed after 0.001 seconds.
+√ Suite LadderUnitTests passed after 0.001 seconds.
+◊ Suite NavGraphHorizontalTests started.
+◊ Test horizontalFieldMatchesReference() started.
+√ Test horizontalFieldMatchesReference() passed after 0.083 seconds.
+√ Suite NavGraphHorizontalTests passed after 0.083 seconds.
+◊ Suite "NavGraph 水平度量单元测试" started.
+◊ Test "standard 选往下跳（10+12+10 < 110），horizontal 选梯子（0 < 20）" started.
+√ Test "standard 选往下跳（10+12+10 < 110），horizontal 选梯子（0 < 20）" passed after 0.001 seconds.
+◊ Test ".standard 与 v1 route 结果相同" started.
+√ Test ".standard 与 v1 route 结果相同" passed after 0.001 seconds.
+◊ Test "同一 Surface 可达且长度为水平距离；不连通或起点不在图中时不可达" started.
+√ Test "同一 Surface 可达且长度为水平距离；不连通或起点不在图中时不可达" passed after 0.001 seconds.
+√ Suite "NavGraph 水平度量单元测试" passed after 0.001 seconds.
+◊ Suite NavGraphTests started.
+◊ Test plankEdgeAtSharedLedgeBoundaryUsesOwnWindow() started.
+√ Test plankEdgeAtSharedLedgeBoundaryUsesOwnWindow() passed after 0.001 seconds.
+◊ Test navGraphEdgesMatchReference() started.
+√ Test navGraphEdgesMatchReference() passed after 0.055 seconds.
+◊ Test routeIsValidAndComplete() started.
+√ Test routeIsValidAndComplete() passed after 0.071 seconds.
+√ Suite NavGraphTests passed after 0.127 seconds.
+◊ Suite "NavGraph 单元测试" started.
+◊ Test "首尾相接、同 y 的两条窗沿建双向行走边" started.
+√ Test "首尾相接、同 y 的两条窗沿建双向行走边" passed after 0.001 seconds.
+◊ Test "小跳边：高差 ≤ 24、间隙 ≤ 16 双向；超出时没有" started.
+√ Test "小跳边：高差 ≤ 24、间隙 ≤ 16 双向；超出时没有" passed after 0.001 seconds.
+◊ Test "往下跳只从高到低，落到端点正下方最近的 Surface" started.
+√ Test "往下跳只从高到低，落到端点正下方最近的 Surface" passed after 0.001 seconds.
+◊ Test "高差超过 Drop_Max_Height 不建往下跳边" started.
+√ Test "高差超过 Drop_Max_Height 不建往下跳边" passed after 0.001 seconds.
+◊ Test "木板连接两个窗口的窗沿，路线经过木板" started.
+√ Test "木板连接两个窗口的窗沿，路线经过木板" passed after 0.001 seconds.
+◊ Test "梯子建双向爬梯边，把 Ground 接回窗沿" started.
+√ Test "梯子建双向爬梯边，把 Ground 接回窗沿" passed after 0.001 seconds.
+◊ Test "同一 Surface 的路线没有步骤；建图与寻路结果确定" started.
+√ Test "同一 Surface 的路线没有步骤；建图与寻路结果确定" passed after 0.001 seconds.
+◊ Test "边从图中移除后旧路线失效" started.
+√ Test "边从图中移除后旧路线失效" passed after 0.001 seconds.
+√ Suite "NavGraph 单元测试" passed after 0.002 seconds.
+◊ Suite PersistenceTests started.
+◊ Test saveFileRoundTrip() started.
+√ Test saveFileRoundTrip() passed after 0.054 seconds.
+◊ Test engineSaveRoundTrip() started.
+√ Test engineSaveRoundTrip() passed after 2.360 seconds.
+◊ Test snapshotNormalizesToGroundObjects() started.
+√ Test snapshotNormalizesToGroundObjects() passed after 3.017 seconds.
+◊ Test corruptSaveFallsBack() started.
+√ Test corruptSaveFallsBack() passed after 3.429 seconds.
+√ Suite PersistenceTests passed after 8.861 seconds.
+◊ Suite PersistenceExampleTests started.
+◊ Test doneRestoreCountdownNotYetElapsed() started.
+√ Test doneRestoreCountdownNotYetElapsed() passed after 0.026 seconds.
+◊ Test doneRestoreCountdownElapsedWhileClosed() started.
+√ Test doneRestoreCountdownElapsedWhileClosed() passed after 0.016 seconds.
+◊ Test plantingSavedAsTravelWithFlowerInGiversHands() started.
+√ Test plantingSavedAsTravelWithFlowerInGiversHands() passed after 0.013 seconds.
+◊ Test growingRestoreRecomputesStageFromPlantedAt() started.
+√ Test growingRestoreRecomputesStageFromPlantedAt() passed after 0.012 seconds.
+◊ Test missingWorldJSONStartsFirstLaunch() started.
+√ Test missingWorldJSONStartsFirstLaunch() passed after 0.001 seconds.
+◊ Test failedAutosaveKeepsOriginalAndRetrySucceeds() started.
+√ Test failedAutosaveKeepsOriginalAndRetrySucceeds() passed after 0.001 seconds.
+√ Suite PersistenceExampleTests passed after 0.071 seconds.
+◊ Suite PersistenceUnitTests started.
+◊ Test snapshotNormalizesObjectsToGroundAndKeepsHeldItemsWithResidents() started.
+√ Test snapshotNormalizesObjectsToGroundAndKeepsHeldItemsWithResidents() passed after 0.001 seconds.
+◊ Test snapshotMapsTransientStages() started.
+√ Test snapshotMapsTransientStages() passed after 0.001 seconds.
+◊ Test restoreDropsObjectsToGroundAndResidentsToNearestLedge() started.
+√ Test restoreDropsObjectsToGroundAndResidentsToNearestLedge() passed after 0.013 seconds.
+◊ Test restoreWithoutLedgesPutsResidentsOnGroundAtSavedX() started.
+√ Test restoreWithoutLedgesPutsResidentsOnGroundAtSavedX() passed after 0.001 seconds.
+◊ Test restoreWaitsForFirstSuccessfulPoll() started.
+√ Test restoreWaitsForFirstSuccessfulPoll() passed after 0.001 seconds.
+◊ Test restoreResumesStoryWithParityAndRecomputedGrowth() started.
+√ Test restoreResumesStoryWithParityAndRecomputedGrowth() passed after 0.001 seconds.
+◊ Test restoreTravelGivesGiverTheSavedFlower() started.
+√ Test restoreTravelGivesGiverTheSavedFlower() passed after 0.001 seconds.
+◊ Test restoreDoneStartsNextRoundWhenIntervalPassed() started.
+√ Test restoreDoneStartsNextRoundWhenIntervalPassed() passed after 0.001 seconds.
+√ Suite PersistenceUnitTests passed after 0.019 seconds.
+◊ Suite PersistenceV2Tests started.
+◊ Test wishRestoreRules() started.
+√ Test wishRestoreRules() passed after 0.020 seconds.
+◊ Test saveV2RoundTrip() started.
+√ Test saveV2RoundTrip() passed after 0.035 seconds.
+√ Suite PersistenceV2Tests passed after 0.056 seconds.
+◊ Suite PersistenceV2UnitTests started.
+◊ Test snapshotWritesDecorResidentFieldsAndWishBook() started.
+√ Test snapshotWritesDecorResidentFieldsAndWishBook() passed after 0.001 seconds.
+◊ Test snapshotDuringChaseKeepsPreChaseCooldown() started.
+√ Test snapshotDuringChaseKeepsPreChaseCooldown() passed after 0.001 seconds.
+◊ Test restoreDropsDecorToGroundSilently() started.
+√ Test restoreDropsDecorToGroundSilently() passed after 0.017 seconds.
+◊ Test restoreKeepsFreshWishesAndDropsTimedOutOnes() started.
+√ Test restoreKeepsFreshWishesAndDropsTimedOutOnes() passed after 0.001 seconds.
+◊ Test restoreMatchesVisitTargetByAppName() started.
+√ Test restoreMatchesVisitTargetByAppName() passed after 0.001 seconds.
+◊ Test restoreFlowerUnconditionallyAndCooldownFromSavedTime() started.
+√ Test restoreFlowerUnconditionallyAndCooldownFromSavedTime() passed after 0.001 seconds.
+√ Suite PersistenceV2UnitTests passed after 0.019 seconds.
+◊ Suite PhysicsTests started.
+◊ Test fallAndLanding() started.
+√ Test fallAndLanding() passed after 0.033 seconds.
+√ Suite PhysicsTests passed after 0.033 seconds.
+◊ Suite GroundWaitPropertyTests started.
+◊ Test groundWaitStaysWithinRange() started.
+√ Test groundWaitStaysWithinRange() passed after 0.136 seconds.
+√ Suite GroundWaitPropertyTests passed after 0.136 seconds.
+◊ Suite "Physics 单元测试" started.
+◊ Test landsOnHighestSurfaceBelowStart() started.
+√ Test landsOnHighestSurfaceBelowStart() passed after 0.001 seconds.
+◊ Test surfaceAtStartIsNotLandingSurface() started.
+√ Test surfaceAtStartIsNotLandingSurface() passed after 0.001 seconds.
+◊ Test surfaceNotCoveringXIsIgnored() started.
+√ Test surfaceNotCoveringXIsIgnored() passed after 0.001 seconds.
+◊ Test startXIsClampedToScreen() started.
+√ Test startXIsClampedToScreen() passed after 0.001 seconds.
+◊ Test largeDtStillLandsOnFirstSurface() started.
+√ Test largeDtStillLandsOnFirstSurface() passed after 0.001 seconds.
+◊ Test fullScreenFallWithinTwoSeconds() started.
+√ Test fullScreenFallWithinTwoSeconds() passed after 0.001 seconds.
+√ Suite "Physics 单元测试" passed after 0.001 seconds.
+◊ Suite PlankRulesTests started.
+◊ Test plankSnapPicksNearestLedgesOfTwoWindows() started.
+√ Test plankSnapPicksNearestLedgesOfTwoWindows() passed after 0.028 seconds.
+◊ Test plankValidityMatchesReferencePredicate() started.
+√ Test plankValidityMatchesReferencePredicate() passed after 0.026 seconds.
+◊ Test placedPlankValidityTracksReferenceUnderWindowOps() started.
+√ Test placedPlankValidityTracksReferenceUnderWindowOps() passed after 0.067 seconds.
+◊ Test plankValidityBoundaryIsInclusive() started.
+√ Test plankValidityBoundaryIsInclusive() passed after 0.001 seconds.
+√ Suite PlankRulesTests passed after 0.123 seconds.
+◊ Suite PlankUnitTests started.
+◊ Test snapPicksNearestLedgesOfTwoWindows() started.
+√ Test snapPicksNearestLedgesOfTwoWindows() passed after 0.001 seconds.
+◊ Test snapNeedsTwoWindows() started.
+√ Test snapNeedsTwoWindows() passed after 0.001 seconds.
+◊ Test validityRules() started.
+√ Test validityRules() passed after 0.001 seconds.
+◊ Test placedPlankSurfaceFollowsWindowsAndHiddenSuspendsValidation() started.
+√ Test placedPlankSurfaceFollowsWindowsAndHiddenSuspendsValidation() passed after 0.001 seconds.
+◊ Test surfaceIDOrdering() started.
+√ Test surfaceIDOrdering() passed after 0.001 seconds.
+√ Suite PlankUnitTests passed after 0.001 seconds.
+◊ Suite PokeV2PropertyTests started.
+◊ Test pokeOnlyShowsQuestionForSleepingAndChasingResidents() started.
+√ Test pokeOnlyShowsQuestionForSleepingAndChasingResidents() passed after 1.539 seconds.
+√ Suite PokeV2PropertyTests passed after 1.539 seconds.
+◊ Suite PollRatePolicyTests started.
+◊ Test pollRatePolicyMatchesReference() started.
+√ Test pollRatePolicyMatchesReference() passed after 0.042 seconds.
+◊ Test engineIdlesOnStaticDesktopAndWakesOnActivity() started.
+√ Test engineIdlesOnStaticDesktopAndWakesOnActivity() passed after 0.751 seconds.
+√ Suite PollRatePolicyTests passed after 0.794 seconds.
+◊ Suite PollRatePolicyUnitTests started.
+◊ Test startsActiveAndGoesIdleAfterTwoQuietSeconds() started.
+√ Test startsActiveAndGoesIdleAfterTwoQuietSeconds() passed after 0.001 seconds.
+◊ Test anyActivityReturnsToActiveAndRestartsQuietTimer() started.
+√ Test anyActivityReturnsToActiveAndRestartsQuietTimer() passed after 0.001 seconds.
+◊ Test continuousDragStaysActive() started.
+√ Test continuousDragStaysActive() passed after 0.001 seconds.
+◊ Test clockGoingBackwardRestartsQuietTimer() started.
+√ Test clockGoingBackwardRestartsQuietTimer() passed after 0.001 seconds.
+◊ Test staticDesktopGoesIdleAndWindowMoveWakesNextPoll() started.
+√ Test staticDesktopGoesIdleAndWindowMoveWakesNextPoll() passed after 0.002 seconds.
+◊ Test pointerActivityKeepsActive() started.
+√ Test pointerActivityKeepsActive() passed after 0.001 seconds.
+◊ Test walkingResidentKeepsActive() started.
+√ Test walkingResidentKeepsActive() passed after 0.005 seconds.
+√ Suite PollRatePolicyUnitTests passed after 0.010 seconds.
+◊ Suite PollRateV2Tests started.
+◊ Test staticV2DesktopDropsToIdleAndWakesOnChange() started.
+√ Test staticV2DesktopDropsToIdleAndWakesOnChange() passed after 0.711 seconds.
+√ Suite PollRateV2Tests passed after 0.711 seconds.
+◊ Suite PrivacyTests started.
+◊ Test apiKeyNeverLeavesSecretStoreAndAuthorizationHeader() started.
+√ Test apiKeyNeverLeavesSecretStoreAndAuthorizationHeader() passed after 9.629 seconds.
+√ Suite PrivacyTests passed after 9.630 seconds.
+◊ Suite PromptBuilderUnitTests started.
+◊ Test residentRefsMapOnlyResidentIDs() started.
+√ Test residentRefsMapOnlyResidentIDs() passed after 0.001 seconds.
+◊ Test eventKeepsWhitelistedDetailOnly() started.
+√ Test eventKeepsWhitelistedDetailOnly() passed after 0.001 seconds.
+◊ Test invalidWhitelistValuesBecomeNil() started.
+√ Test invalidWhitelistValuesBecomeNil() passed after 0.001 seconds.
+◊ Test thoughtShownNeverEntersPayload() started.
+√ Test thoughtShownNeverEntersPayload() passed after 0.001 seconds.
+◊ Test diaryPayloadExcludesAppNamesAndWindowData() started.
+√ Test diaryPayloadExcludesAppNamesAndWindowData() passed after 0.001 seconds.
+◊ Test messagesRenderSystemAndUser() started.
+√ Test messagesRenderSystemAndUser() passed after 0.001 seconds.
+◊ Test systemTextDiffersByPurpose() started.
+√ Test systemTextDiffersByPurpose() passed after 0.001 seconds.
+√ Suite PromptBuilderUnitTests passed after 0.001 seconds.
+◊ Suite PromptPayloadTests started.
+◊ Test promptPayloadPrivacyInvariant() started.
+√ Test promptPayloadPrivacyInvariant() passed after 0.537 seconds.
+◊ Test appNameAndThoughtNeverRendered() started.
+√ Test appNameAndThoughtNeverRendered() passed after 0.001 seconds.
+√ Suite PromptPayloadTests passed after 0.538 seconds.
+◊ Suite ResidentNavigationUnitTests started.
+◊ Test crossesPlankAndStopsAtTarget() started.
+√ Test crossesPlankAndStopsAtTarget() passed after 0.001 seconds.
+◊ Test waitsOnLedgeFacingTargetThenLeavesWhenReachable() started.
+√ Test waitsOnLedgeFacingTargetThenLeavesWhenReachable() passed after 0.001 seconds.
+◊ Test replansIntoWaitingWhenPlankRemoved() started.
+√ Test replansIntoWaitingWhenPlankRemoved() passed after 0.001 seconds.
+◊ Test groundWaitingStaysAroundNearestPoint() started.
+√ Test groundWaitingStaysAroundNearestPoint() passed after 0.005 seconds.
+◊ Test dropsFromLedgeToGroundWithTraversal() started.
+√ Test dropsFromLedgeToGroundWithTraversal() passed after 0.001 seconds.
+◊ Test carryingIsSlowerThanWalking() started.
+√ Test carryingIsSlowerThanWalking() passed after 0.001 seconds.
+√ Suite ResidentNavigationUnitTests passed after 0.009 seconds.
+◊ Suite ResidentTests started.
+◊ Test residentOnlyFollowsCurrentValidRoute() started.
+√ Test residentOnlyFollowsCurrentValidRoute() passed after 1.869 seconds.
+√ Suite ResidentTests passed after 1.869 seconds.
+◊ Suite ResidentConfinementTests started.
+◊ Test idleResidentsStayOnTheirSurface() started.
+√ Test idleResidentsStayOnTheirSurface() passed after 1.298 seconds.
+√ Suite ResidentConfinementTests passed after 1.298 seconds.
+◊ Suite SupportFailureTests started.
+◊ Test supportFailureTransitions() started.
+√ Test supportFailureTransitions() passed after 0.149 seconds.
+√ Suite SupportFailureTests passed after 0.149 seconds.
+◊ Suite CarryingInvariantTests started.
+◊ Test carryingInvariants() started.
+√ Test carryingInvariants() passed after 4.682 seconds.
+√ Suite CarryingInvariantTests passed after 4.682 seconds.
+◊ Suite ResidentUnitTests started.
+◊ Test randomSourceIsDeterministic() started.
+√ Test randomSourceIsDeterministic() passed after 0.001 seconds.
+◊ Test residentStateHasTwelveCases() started.
+√ Test residentStateHasTwelveCases() passed after 0.001 seconds.
+◊ Test wanderStaysOnLedgeAndTurnsAround() started.
+√ Test wanderStaysOnLedgeAndTurnsAround() passed after 0.006 seconds.
+◊ Test walkingIntoEndpointTurnsAround() started.
+√ Test walkingIntoEndpointTurnsAround() passed after 0.001 seconds.
+◊ Test wanderOnGroundStaysInGround() started.
+√ Test wanderOnGroundStaysInGround() passed after 0.002 seconds.
+◊ Test hiddenWindowResidentDoesNotMove() started.
+√ Test hiddenWindowResidentDoesNotMove() passed after 0.001 seconds.
+◊ Test fallingResidentLandsOnLedgeAndBecomesIdle() started.
+√ Test fallingResidentLandsOnLedgeAndBecomesIdle() passed after 0.001 seconds.
+◊ Test sameSeedSameTrajectory() started.
+√ Test sameSeedSameTrajectory() passed after 0.001 seconds.
+√ Suite ResidentUnitTests passed after 0.011 seconds.
+◊ Suite ResidentV2Tests started.
+◊ Test walkDistanceAccumulatesWalkingFramesOnly() started.
+√ Test walkDistanceAccumulatesWalkingFramesOnly() passed after 2.216 seconds.
+√ Suite ResidentV2Tests passed after 2.216 seconds.
+◊ Suite ResidentV2UnitTests started.
+◊ Test newFieldsDefaultToV1Behavior() started.
+√ Test newFieldsDefaultToV1Behavior() passed after 0.001 seconds.
+◊ Test speedFactorAboveOneRunsAtScaledWalkSpeed() started.
+√ Test speedFactorAboveOneRunsAtScaledWalkSpeed() passed after 0.001 seconds.
+◊ Test smallJumpAndDropAreNotRunning() started.
+√ Test smallJumpAndDropAreNotRunning() passed after 0.001 seconds.
+◊ Test reachPointStopsWithinArriveDistance() started.
+√ Test reachPointStopsWithinArriveDistance() passed after 0.001 seconds.
+◊ Test reachWindowArrivesOnFirstLedgeStep() started.
+√ Test reachWindowArrivesOnFirstLedgeStep() passed after 0.001 seconds.
+◊ Test reachWindowUnreachableWaitsAndAlreadyThereStops() started.
+√ Test reachWindowUnreachableWaitsAndAlreadyThereStops() passed after 0.001 seconds.
+◊ Test reachWindowPicksShortestLedgeSegment() started.
+√ Test reachWindowPicksShortestLedgeSegment() passed after 0.001 seconds.
+◊ Test holdStaysIdleAndFacesTarget() started.
+√ Test holdStaysIdleAndFacesTarget() passed after 0.001 seconds.
+◊ Test sittingAndSleepingSkipMovement() started.
+√ Test sittingAndSleepingSkipMovement() passed after 0.001 seconds.
+◊ Test sittingResidentHitRectIsLifted() started.
+√ Test sittingResidentHitRectIsLifted() passed after 0.001 seconds.
+◊ Test engineAccumulatesWalkDistanceForWalkingFrames() started.
+√ Test engineAccumulatesWalkDistanceForWalkingFrames() passed after 0.017 seconds.
+√ Suite ResidentV2UnitTests passed after 0.021 seconds.
+◊ Suite RestoreLandingTests started.
+◊ Test restoredObjectsLandAtClampedSavedPositions() started.
+√ Test restoredObjectsLandAtClampedSavedPositions() passed after 0.456 seconds.
+◊ Test groundObjectsClampedIntoNewGroundAfterScreenChange() started.
+√ Test groundObjectsClampedIntoNewGroundAfterScreenChange() passed after 0.037 seconds.
+√ Suite RestoreLandingTests passed after 0.494 seconds.
+◊ Suite RestoreLandingV2Tests started.
+◊ Test restoredDecorsLandOnGroundAndResidentsKeepWalkDistance() started.
+√ Test restoredDecorsLandOnGroundAndResidentsKeepWalkDistance() passed after 0.560 seconds.
+√ Suite RestoreLandingV2Tests passed after 0.560 seconds.
+◊ Suite SaveFileUnitTests started.
+◊ Test roundTripsAndSortsByID() started.
+√ Test roundTripsAndSortsByID() passed after 0.001 seconds.
+◊ Test encodesRequiredFieldsWithExplicitNulls() started.
+√ Test encodesRequiredFieldsWithExplicitNulls() passed after 0.016 seconds.
+◊ Test versionMismatchThrows() started.
+√ Test versionMismatchThrows() passed after 0.002 seconds.
+◊ Test v1SaveIsVersionMismatch() started.
+√ Test v1SaveIsVersionMismatch() passed after 0.001 seconds.
+◊ Test wishBookDecodingIsLossy() started.
+√ Test wishBookDecodingIsLossy() passed after 0.001 seconds.
+◊ Test visitWishWithoutAppIsInvalid() started.
+√ Test visitWishWithoutAppIsInvalid() passed after 0.001 seconds.
+◊ Test wishBookDropsChaseOnInit() started.
+√ Test wishBookDropsChaseOnInit() passed after 0.001 seconds.
+◊ Test garbageThrowsInvalidData() started.
+√ Test garbageThrowsInvalidData() passed after 0.001 seconds.
+◊ Test unknownObjectKindsAreSkipped() started.
+√ Test unknownObjectKindsAreSkipped() passed after 0.001 seconds.
+◊ Test persistedStageMapsShortStages() started.
+√ Test persistedStageMapsShortStages() passed after 0.001 seconds.
+◊ Test normalizedTimeIsStable() started.
+√ Test normalizedTimeIsStable() passed after 0.001 seconds.
+√ Suite SaveFileUnitTests passed after 0.022 seconds.
+◊ Suite SaveFileV2Tests started.
+◊ Test nonV2SaveFallsBack() started.
+√ Test nonV2SaveFallsBack() passed after 3.250 seconds.
+◊ Test unlockedDecorDecodingIsLossy() started.
+√ Test unlockedDecorDecodingIsLossy() passed after 0.133 seconds.
+√ Suite SaveFileV2Tests passed after 3.384 seconds.
+◊ Test coreModuleLoads() started.
+√ Test coreModuleLoads() passed after 0.001 seconds.
+◊ Suite StoryDirectorTests started.
+◊ Test homeSelection() started.
+√ Test homeSelection() passed after 0.067 seconds.
+√ Suite StoryDirectorTests passed after 0.067 seconds.
+◊ Suite StoryReachabilityTests started.
+◊ Test storyStageMatchesReachability() started.
+√ Test storyStageMatchesReachability() passed after 2.639 seconds.
+√ Suite StoryReachabilityTests passed after 2.639 seconds.
+◊ Suite PlantingInterruptTests started.
+◊ Test plantingInterruptedByHangOrFall() started.
+√ Test plantingInterruptedByHangOrFall() passed after 1.419 seconds.
+√ Suite PlantingInterruptTests passed after 1.419 seconds.
+◊ Suite FastForwardTests started.
+◊ Test fastForward() started.
+√ Test fastForward() passed after 0.029 seconds.
+√ Suite FastForwardTests passed after 0.029 seconds.
+◊ Suite FlowerCapTests started.
+◊ Test flowerCap() started.
+√ Test flowerCap() passed after 0.060 seconds.
+√ Suite FlowerCapTests passed after 0.060 seconds.
+◊ Suite RestartTests started.
+◊ Test restartStory() started.
+√ Test restartStory() passed after 0.038 seconds.
+√ Suite RestartTests passed after 0.038 seconds.
+◊ Suite GiverRotationTests started.
+◊ Test giverRotation() started.
+√ Test giverRotation() passed after 0.187 seconds.
+√ Suite GiverRotationTests passed after 0.187 seconds.
+◊ Suite StoryDirectorUnitTests started.
+◊ Test giverAlternatesByRound() started.
+√ Test giverAlternatesByRound() passed after 0.001 seconds.
+◊ Test selectHomesPicksWidestPairAndBreaksTiesByFront() started.
+√ Test selectHomesPicksWidestPairAndBreaksTiesByFront() passed after 0.001 seconds.
+◊ Test waitsOnGroundUntilTwoWindowsThenBegins() started.
+√ Test waitsOnGroundUntilTwoWindowsThenBegins() passed after 0.001 seconds.
+◊ Test fullRoundThenRolesSwap() started.
+√ Test fullRoundThenRolesSwap() passed after 0.008 seconds.
+◊ Test plantingInterruptedByFallReturnsToTravel() started.
+√ Test plantingInterruptedByFallReturnsToTravel() passed after 0.007 seconds.
+◊ Test plantingPausesWhileWindowHidden() started.
+√ Test plantingPausesWhileWindowHidden() passed after 0.008 seconds.
+◊ Test fastForwardInGrowingAdvancesExactlyOneStage() started.
+√ Test fastForwardInGrowingAdvancesExactlyOneStage() passed after 0.008 seconds.
+◊ Test fastForwardInDoneStartsNextRoundImmediately() started.
+√ Test fastForwardInDoneStartsNextRoundImmediately() passed after 0.007 seconds.
+◊ Test fastForwardInOtherStagesChangesNothing() started.
+√ Test fastForwardInOtherStagesChangesNothing() passed after 0.001 seconds.
+◊ Test restartClearsFlowersAndFruitsKeepsPlanksAndRebegins() started.
+√ Test restartClearsFlowersAndFruitsKeepsPlanksAndRebegins() passed after 0.008 seconds.
+◊ Test restartIsIndependentOfStage() started.
+√ Test restartIsIndependentOfStage() passed after 0.001 seconds.
+◊ Test assignHomesPlacesWithoutStartingRound() started.
+√ Test assignHomesPlacesWithoutStartingRound() passed after 0.001 seconds.
+◊ Test assignHomesWithoutPlacingKeepsResidents() started.
+√ Test assignHomesWithoutPlacingKeepsResidents() passed after 0.001 seconds.
+◊ Test assignHomesFailsWithOneWindowAndPlacesOnGroundOnce() started.
+√ Test assignHomesFailsWithOneWindowAndPlacesOnGroundOnce() passed after 0.001 seconds.
+◊ Test wishDrivenUpdateWithoutStageDoesNothing() started.
+√ Test wishDrivenUpdateWithoutStageDoesNothing() passed after 0.001 seconds.
+◊ Test beginFlowerWishUsesRoundForRoles() started.
+√ Test beginFlowerWishUsesRoundForRoles() passed after 0.001 seconds.
+◊ Test wishDrivenDoneRecordsDoneAtAndDoesNotStartNextRound() started.
+√ Test wishDrivenDoneRecordsDoneAtAndDoesNotStartNextRound() passed after 0.007 seconds.
+◊ Test evictsOldestStoryFlower() started.
+√ Test evictsOldestStoryFlower() passed after 0.001 seconds.
+√ Suite StoryDirectorUnitTests passed after 0.065 seconds.
+◊ Suite StoryEngineTests started.
+◊ Test defaultEngineAssignsHomesWithoutStartingStory() started.
+√ Test defaultEngineAssignsHomesWithoutStartingStory() passed after 0.001 seconds.
+◊ Test flowerWishStartsStoryAndExposesView() started.
+√ Test flowerWishStartsStoryAndExposesView() passed after 0.001 seconds.
+◊ Test legacyEnginesWithoutDemoResidentHaveNoStory() started.
+√ Test legacyEnginesWithoutDemoResidentHaveNoStory() passed after 0.001 seconds.
+◊ Test giverShowsWishBubbleWhileWaitingOnLedge() started.
+√ Test giverShowsWishBubbleWhileWaitingOnLedge() passed after 0.002 seconds.
+◊ Test wishBubbleClearsWhenRouteAppears() started.
+√ Test wishBubbleClearsWhenRouteAppears() passed after 0.002 seconds.
+◊ Test storyRunsToDoneWithFastForward() started.
+√ Test storyRunsToDoneWithFastForward() passed after 0.058 seconds.
+◊ Test fastForwardOutsideGrowingOrDoneChangesNothing() started.
+√ Test fastForwardOutsideGrowingOrDoneChangesNothing() passed after 0.001 seconds.
+◊ Test resetWorldClearsItemsKeepsPlanks() started.
+√ Test resetWorldClearsItemsKeepsPlanks() passed after 0.001 seconds.
+◊ Test debugSeekOverridesStoryGoalUntilArrival() started.
+√ Test debugSeekOverridesStoryGoalUntilArrival() passed after 0.075 seconds.
+√ Suite StoryEngineTests passed after 0.145 seconds.
+◊ Suite StoryExampleTests started.
+◊ Test residentsStayOnGroundUntilTwoWindowsThenBegin() started.
+√ Test residentsStayOnGroundUntilTwoWindowsThenBegin() passed after 0.028 seconds.
+◊ Test flowerPlantedOnReceiversWindowLedge() started.
+√ Test flowerPlantedOnReceiversWindowLedge() passed after 0.034 seconds.
+◊ Test flowerPlantedOnPlankWhenReceiverStandsOnIt() started.
+√ Test flowerPlantedOnPlankWhenReceiverStandsOnIt() passed after 0.031 seconds.
+◊ Test flowerPlantedOnGroundWhenBothOnGround() started.
+√ Test flowerPlantedOnGroundWhenBothOnGround() passed after 0.041 seconds.
+◊ Test plantingTimerPausesWhileHomeHidden() started.
+√ Test plantingTimerPausesWhileHomeHidden() passed after 0.046 seconds.
+◊ Test receiverKeepsFruitAfterFallAndDeliversOnGround() started.
+√ Test receiverKeepsFruitAfterFallAndDeliversOnGround() passed after 0.128 seconds.
+√ Suite StoryExampleTests passed after 0.311 seconds.
+◊ Suite SurfaceBuilderTests started.
+◊ Test ledgePointwiseCharacterization() started.
+√ Test ledgePointwiseCharacterization() passed after 0.044 seconds.
+◊ Test surfaceStructuralInvariants() started.
+√ Test surfaceStructuralInvariants() passed after 0.029 seconds.
+◊ Test surfaceComputationIsDeterministic() started.
+√ Test surfaceComputationIsDeterministic() passed after 0.058 seconds.
+√ Suite SurfaceBuilderTests passed after 0.132 seconds.
+◊ Suite SurfaceBuilderUnitTests started.
+◊ Test emptyInputGivesOnlyGround() started.
+√ Test emptyInputGivesOnlyGround() passed after 0.001 seconds.
+◊ Test frontWindowSplitsLedgeBehind() started.
+√ Test frontWindowSplitsLedgeBehind() passed after 0.001 seconds.
+◊ Test frontWindowEdgeExactlyAtLedgeYCovers() started.
+√ Test frontWindowEdgeExactlyAtLedgeYCovers() passed after 0.001 seconds.
+◊ Test frontWindowNotCoveringYDoesNotCut() started.
+√ Test frontWindowNotCoveringYDoesNotCut() passed after 0.001 seconds.
+◊ Test backWindowDoesNotCutFront() started.
+√ Test backWindowDoesNotCutFront() passed after 0.001 seconds.
+◊ Test outputIndependentOfInputOrder() started.
+√ Test outputIndependentOfInputOrder() passed after 0.001 seconds.
+√ Suite SurfaceBuilderUnitTests passed after 0.001 seconds.
+◊ Suite ThoughtEngineIntegrationUnitTests started.
+◊ Test landingRequestsThoughtAndResultIsShownWithRecord() started.
+√ Test landingRequestsThoughtAndResultIsShownWithRecord() passed after 0.001 seconds.
+◊ Test disabledThoughtsSendNoRequests() started.
+√ Test disabledThoughtsSendNoRequests() passed after 0.018 seconds.
+◊ Test mismatchedResultIdIsIgnored() started.
+√ Test mismatchedResultIdIsIgnored() passed after 0.001 seconds.
+◊ Test resultArrivingWhileWorldHiddenIsDroppedWithoutRecord() started.
+√ Test resultArrivingWhileWorldHiddenIsDroppedWithoutRecord() passed after 0.001 seconds.
+◊ Test worldHiddenOrDisablingRemovesShownThoughtSameFrame() started.
+√ Test worldHiddenOrDisablingRemovesShownThoughtSameFrame() passed after 0.002 seconds.
+◊ Test seatLiftFollowsSittingState() started.
+√ Test seatLiftFollowsSittingState() passed after 0.001 seconds.
+◊ Test thoughtWidthHasPaddingAndIconMinimum() started.
+√ Test thoughtWidthHasPaddingAndIconMinimum() passed after 0.001 seconds.
+◊ Test thoughtSitsAboveWishBubbleWithGap() started.
+√ Test thoughtSitsAboveWishBubbleWithGap() passed after 0.001 seconds.
+◊ Test headTopAccountsForLifts() started.
+√ Test headTopAccountsForLifts() passed after 0.001 seconds.
+√ Suite ThoughtEngineIntegrationUnitTests passed after 0.025 seconds.
+◊ Suite ThoughtEnginePropertyTests started.
+◊ Test thoughtStateMachineMatchesReference() started.
+√ Test thoughtStateMachineMatchesReference() passed after 0.470 seconds.
+√ Suite ThoughtEnginePropertyTests passed after 0.470 seconds.
+◊ Suite ThoughtIsolationTests started.
+◊ Test thoughtRequestsDoNotAffectWorldProgress() started.
+√ Test thoughtRequestsDoNotAffectWorldProgress() passed after 2.326 seconds.
+◊ Test scenariosExerciseRequestsAndShownThoughts() started.
+√ Test scenariosExerciseRequestsAndShownThoughts() passed after 0.250 seconds.
+√ Suite ThoughtIsolationTests passed after 2.577 seconds.
+◊ Suite ThoughtLayoutPropertyTests started.
+◊ Test thoughtBubbleWidthAndPlacement() started.
+√ Test thoughtBubbleWidthAndPlacement() passed after 0.011 seconds.
+◊ Test moreGraphemesNeverNarrowerAndMaxLengthFits() started.
+√ Test moreGraphemesNeverNarrowerAndMaxLengthFits() passed after 0.001 seconds.
+◊ Test invalidTextWidthTreatedAsZero() started.
+√ Test invalidTextWidthTreatedAsZero() passed after 0.001 seconds.
+√ Suite ThoughtLayoutPropertyTests passed after 0.013 seconds.
+◊ Suite ThoughtNormalizePropertyTests started.
+◊ Test normalizeProducesSingleLineTrimmedBoundedPrefix() started.
+√ Test normalizeProducesSingleLineTrimmedBoundedPrefix() passed after 0.036 seconds.
+◊ Test normalizeRespectsDefaultMaxLength() started.
+√ Test normalizeRespectsDefaultMaxLength() passed after 0.005 seconds.
+√ Suite ThoughtNormalizePropertyTests passed after 0.042 seconds.
+◊ Suite ThoughtUnitTests started.
+◊ Test normalizeReplacesNewlineRunsAndTrims() started.
+√ Test normalizeReplacesNewlineRunsAndTrims() passed after 0.001 seconds.
+◊ Test normalizeTruncatesByGraphemeAndTrimsTail() started.
+√ Test normalizeTruncatesByGraphemeAndTrimsTail() passed after 0.001 seconds.
+◊ Test normalizeReturnsNilForBlank() started.
+√ Test normalizeReturnsNilForBlank() passed after 0.001 seconds.
+◊ Test residentThoughtDefaultsToNil() started.
+√ Test residentThoughtDefaultsToNil() passed after 0.001 seconds.
+◊ Test triggerEventSendsOneRequestAndBlocksFurther() started.
+√ Test triggerEventSendsOneRequestAndBlocksFurther() passed after 0.001 seconds.
+◊ Test matchingResultShowsThoughtAndWritesRecord() started.
+√ Test matchingResultShowsThoughtAndWritesRecord() passed after 0.001 seconds.
+◊ Test failureAndSuppressedDoNotCountTowardInterval() started.
+√ Test failureAndSuppressedDoNotCountTowardInterval() passed after 0.001 seconds.
+◊ Test disablingDropsInFlightAndRemovesThought() started.
+√ Test disablingDropsInFlightAndRemovesThought() passed after 0.001 seconds.
+◊ Test recentKeepsLastTwentyEvents() started.
+√ Test recentKeepsLastTwentyEvents() passed after 0.001 seconds.
+√ Suite ThoughtUnitTests passed after 0.002 seconds.
+◊ Suite ToolboxLayoutTests started.
+◊ Test toolboxLayoutWithDecorSlots() started.
+√ Test toolboxLayoutWithDecorSlots() passed after 0.008 seconds.
+◊ Test emptyUnlockedMatchesV1() started.
+√ Test emptyUnlockedMatchesV1() passed after 0.001 seconds.
+◊ Test allUnlockedExtendsLeft() started.
+√ Test allUnlockedExtendsLeft() passed after 0.001 seconds.
+√ Suite ToolboxLayoutTests passed after 0.009 seconds.
+◊ Suite V2ScenarioTests started.
+◊ Test fullV2Scenario() started.
+√ Test fullV2Scenario() passed after 0.100 seconds.
+√ Suite V2ScenarioTests passed after 0.100 seconds.
+◊ Suite VisitRestoreTests started.
+◊ Test visitTargetRestoreMatching() started.
+√ Test visitTargetRestoreMatching() passed after 0.020 seconds.
+√ Suite VisitRestoreTests passed after 0.020 seconds.
+◊ Suite VisitWishTests started.
+◊ Test visitFlagPointAndArrow() started.
+√ Test visitFlagPointAndArrow() passed after 0.062 seconds.
+◊ Test worldViewVisitFlagFollowsTarget() started.
+√ Test worldViewVisitFlagFollowsTarget() passed after 0.177 seconds.
+√ Suite VisitWishTests passed after 0.240 seconds.
+◊ Suite WindowFilterTests started.
+◊ Test windowFiltering() started.
+√ Test windowFiltering() passed after 0.034 seconds.
+◊ Test failedPollLeavesWorldUnchanged() started.
+√ Test failedPollLeavesWorldUnchanged() passed after 2.033 seconds.
+√ Suite WindowFilterTests passed after 2.068 seconds.
+◊ Suite WindowFilterUnitTests started.
+◊ Test emptyInputGivesEmptyResult() started.
+√ Test emptyInputGivesEmptyResult() passed after 0.001 seconds.
+◊ Test filtersIneligibleAndRenumbersZIndex() started.
+√ Test filtersIneligibleAndRenumbersZIndex() passed after 0.001 seconds.
+◊ Test centerOnScreenEdgeIsKept() started.
+√ Test centerOnScreenEdgeIsKept() passed after 0.001 seconds.
+√ Suite WindowFilterUnitTests passed after 0.001 seconds.
+◊ Suite "WindowTable" started.
+◊ Test "首次轮询：全部窗口报告为新出现且可见" started.
+√ Test "首次轮询：全部窗口报告为新出现且可见" passed after 0.001 seconds.
+◊ Test "最小化或切到其他桌面空间：判为隐藏，保留最后可见快照" started.
+√ Test "最小化或切到其他桌面空间：判为隐藏，保留最后可见快照" passed after 0.001 seconds.
+◊ Test "隐藏后重新显示：报告 shown，位置变化时同时报告 geometryChanged" started.
+√ Test "隐藏后重新显示：报告 shown，位置变化时同时报告 geometryChanged" passed after 0.001 seconds.
+◊ Test "ID 消失：判为关闭，删除记录并附带最后可见快照" started.
+√ Test "ID 消失：判为关闭，删除记录并附带最后可见快照" passed after 0.016 seconds.
+◊ Test "隐藏后关闭：附带的是隐藏前最后一次可见的快照" started.
+√ Test "隐藏后关闭：附带的是隐藏前最后一次可见的快照" passed after 0.001 seconds.
+◊ Test "轮询失败：不改动记录，不判任何窗口关闭；下一次成功轮询照常处理" started.
+√ Test "轮询失败：不改动记录，不判任何窗口关闭；下一次成功轮询照常处理" passed after 0.001 seconds.
+◊ Test "层级变化报告为 geometryChanged" started.
+√ Test "层级变化报告为 geometryChanged" passed after 0.001 seconds.
+√ Suite "WindowTable" passed after 0.017 seconds.
+◊ Suite "FakeWindowSource" started.
+◊ Test "空源输出空列表" started.
+√ Test "空源输出空列表" passed after 0.001 seconds.
+◊ Test "poll 按从前到后输出并从 0 连续编号 zIndex" started.
+√ Test "poll 按从前到后输出并从 0 连续编号 zIndex" passed after 0.001 seconds.
+◊ Test "move 与 resize 在下一次 poll 中体现" started.
+√ Test "move 与 resize 在下一次 poll 中体现" passed after 0.001 seconds.
+◊ Test "bringToFront 与 sendBehind 改变层级" started.
+√ Test "bringToFront 与 sendBehind 改变层级" passed after 0.001 seconds.
+◊ Test "hide 从可见列表移除但保留在 existingIDs；show 回到原层级" started.
+√ Test "hide 从可见列表移除但保留在 existingIDs；show 回到原层级" passed after 0.001 seconds.
+◊ Test "close 从可见列表和 existingIDs 中都移除" started.
+√ Test "close 从可见列表和 existingIDs 中都移除" passed after 0.001 seconds.
+◊ Test "failNextPoll 只让下一次 poll 失败" started.
+√ Test "failNextPoll 只让下一次 poll 失败" passed after 0.001 seconds.
+◊ Test "支持 50 个窗口" started.
+√ Test "支持 50 个窗口" passed after 0.001 seconds.
+√ Suite "FakeWindowSource" passed after 0.002 seconds.
+◊ Suite WishBubbleUnitTests started.
+◊ Test chairWishWithoutChairWaitsOnce() started.
+√ Test chairWishWithoutChairWaitsOnce() passed after 0.008 seconds.
+◊ Test lampWishWithoutLampWaitsOnce() started.
+√ Test lampWishWithoutLampWaitsOnce() passed after 0.009 seconds.
+◊ Test visitWishWithoutRouteWaitsOnce() started.
+√ Test visitWishWithoutRouteWaitsOnce() passed after 0.009 seconds.
+◊ Test becomingWisherDuringVisitStayEndsStayAndShowsWishBubble(_:) started.
+◊ Test case passing 1 argument wisher → .b to becomingWisherDuringVisitStayEndsStayAndShowsWishBubble(_:) started.
+◊ Test case passing 1 argument wisher → .a to becomingWisherDuringVisitStayEndsStayAndShowsWishBubble(_:) started.
+√ Test becomingWisherDuringVisitStayEndsStayAndShowsWishBubble(_:) with 2 test cases passed after 0.003 seconds.
+√ Suite WishBubbleUnitTests passed after 0.031 seconds.
+◊ Suite WishBubbleTests started.
+◊ Test bubblesMatchState() started.
+√ Test bubblesMatchState() passed after 2.464 seconds.
+√ Suite WishBubbleTests passed after 2.464 seconds.
+◊ Suite WishBusyTests started.
+◊ Test becomingBusyEndsActivityInSameStep() started.
+√ Test becomingBusyEndsActivityInSameStep() passed after 0.773 seconds.
+√ Suite WishBusyTests passed after 0.773 seconds.
+◊ Suite WishDirectorTests started.
+◊ Test eligibleTypesMatchReferencePredicate() started.
+√ Test eligibleTypesMatchReferencePredicate() passed after 0.054 seconds.
+◊ Test spawnedWishesAreLegal() started.
+√ Test spawnedWishesAreLegal() passed after 0.177 seconds.
+√ Suite WishDirectorTests passed after 0.232 seconds.
+◊ Suite WishDirectorUnitTests started.
+◊ Test eligibleTypesFollowRequirementConditions() started.
+√ Test eligibleTypesFollowRequirementConditions() passed after 0.001 seconds.
+◊ Test chaseNeedsRouteFromAToBAndOtherCooledDown() started.
+√ Test chaseNeedsRouteFromAToBAndOtherCooledDown() passed after 0.001 seconds.
+◊ Test visitCandidatesExcludeHomesHiddenAndTakenTargets() started.
+√ Test visitCandidatesExcludeHomesHiddenAndTakenTargets() passed after 0.001 seconds.
+◊ Test checksOnlyOnScheduleAndAFirstThenB() started.
+√ Test checksOnlyOnScheduleAndAFirstThenB() passed after 0.001 seconds.
+◊ Test spawnChanceZeroNeverGeneratesAndSameSeedSameSequence() started.
+√ Test spawnChanceZeroNeverGeneratesAndSameSeedSameSequence() passed after 0.003 seconds.
+◊ Test chairWishUnlocksOnceAndPicksShortestThenEarliestPlaced() started.
+√ Test chairWishUnlocksOnceAndPicksShortestThenEarliestPlaced() passed after 0.001 seconds.
+◊ Test chairWishArrivalSitsAndFulfillsWithoutCelebrating() started.
+√ Test chairWishArrivalSitsAndFulfillsWithoutCelebrating() passed after 0.001 seconds.
+◊ Test lampWishDroppedWhenNightEndsAndSleepsOnArrival() started.
+√ Test lampWishDroppedWhenNightEndsAndSleepsOnArrival() passed after 0.001 seconds.
+◊ Test visitWishWaitsWhileHiddenDropsWhenClosedAndFulfillsOnArrival() started.
+√ Test visitWishWaitsWhileHiddenDropsWhenClosedAndFulfillsOnArrival() passed after 0.001 seconds.
+◊ Test timeoutDropsOrdinaryWishButNotFlower() started.
+√ Test timeoutDropsOrdinaryWishButNotFlower() passed after 0.001 seconds.
+◊ Test flowerWishFulfilledWhenStoryReachesDone() started.
+√ Test flowerWishFulfilledWhenStoryReachesDone() passed after 0.001 seconds.
+◊ Test triggerChecksOnlyItsPreconditions() started.
+√ Test triggerChecksOnlyItsPreconditions() passed after 0.001 seconds.
+◊ Test fastForwardEndsRoundIntervalOnlyWhenWaiting() started.
+√ Test fastForwardEndsRoundIntervalOnlyWhenWaiting() passed after 0.001 seconds.
+◊ Test wishIconsAndVisitFlagArrow() started.
+√ Test wishIconsAndVisitFlagArrow() passed after 0.001 seconds.
+√ Suite WishDirectorUnitTests passed after 0.010 seconds.
+◊ Suite WishEngineUnitTests started.
+◊ Test unlockAllDecorRecordsEachTypeOnce() started.
+√ Test unlockAllDecorRecordsEachTypeOnce() passed after 0.001 seconds.
+◊ Test chairWishStartsBeforeUnlockAndShowsBubble() started.
+√ Test chairWishStartsBeforeUnlockAndShowsBubble() passed after 0.001 seconds.
+◊ Test sleepingResidentWakesWhenBecomingBusy() started.
+√ Test sleepingResidentWakesWhenBecomingBusy() passed after 0.001 seconds.
+◊ Test visitWishShowsFlagAndFulfillsWithVisitedFirst() started.
+√ Test visitWishShowsFlagAndFulfillsWithVisitedFirst() passed after 0.020 seconds.
+◊ Test resetWorldClearsDecorWishesAndReassignsHomes() started.
+√ Test resetWorldClearsDecorWishesAndReassignsHomes() passed after 0.001 seconds.
+√ Suite WishEngineUnitTests passed after 0.026 seconds.
+◊ Suite WishExampleTests started.
+◊ Test freshStartHasNoUnlockedDecorAndNoDecorSlot() started.
+√ Test freshStartHasNoUnlockedDecorAndNoDecorSlot() passed after 0.001 seconds.
+◊ Test chairWishFulfillsOnSittingWithoutCelebrating() started.
+√ Test chairWishFulfillsOnSittingWithoutCelebrating() passed after 0.029 seconds.
+◊ Test lampWishFulfillsOnSleepingWithoutCelebrating() started.
+√ Test lampWishFulfillsOnSleepingWithoutCelebrating() passed after 0.002 seconds.
+◊ Test lampWishDroppedWhenLocalClockReachesNightEnd() started.
+√ Test lampWishDroppedWhenLocalClockReachesNightEnd() passed after 0.010 seconds.
+◊ Test visitWisherWaitsWhileTargetHiddenThenWalksThere() started.
+√ Test visitWisherWaitsWhileTargetHiddenThenWalksThere() passed after 0.048 seconds.
+◊ Test visitWishDroppedWhenTargetCloses() started.
+√ Test visitWishDroppedWhenTargetCloses() passed after 0.001 seconds.
+◊ Test flowerWishFulfilledThenBothResumeActivities() started.
+√ Test flowerWishFulfilledThenBothResumeActivities() passed after 0.087 seconds.
+◊ Test pokingWisherShowsQuestionThenRestoresWishBubble() started.
+√ Test pokingWisherShowsQuestionThenRestoresWishBubble() passed after 0.025 seconds.
+√ Suite WishExampleTests passed after 0.208 seconds.
+◊ Suite WishInteractionTests started.
+◊ Test playerOperationsUnaffectedByWishes() started.
+√ Test playerOperationsUnaffectedByWishes() passed after 5.831 seconds.
+◊ Test wishesIndependentAndUnchangedByPokes() started.
+√ Test wishesIndependentAndUnchangedByPokes() passed after 4.757 seconds.
+√ Suite WishInteractionTests passed after 10.589 seconds.
+◊ Suite WishLifecycleTests started.
+◊ Test wishStructureInvariant() started.
+√ Test wishStructureInvariant() passed after 1.589 seconds.
+◊ Test wishTimeoutDropsOnlyOrdinaryWishes() started.
+√ Test wishTimeoutDropsOnlyOrdinaryWishes() passed after 1.673 seconds.
+√ Suite WishLifecycleTests passed after 3.263 seconds.
+◊ Suite WishTargetTests started.
+◊ Test decorTargetIsShortestThenEarliestPlacedAndSticky() started.
+√ Test decorTargetIsShortestThenEarliestPlacedAndSticky() passed after 0.127 seconds.
+√ Suite WishTargetTests passed after 0.128 seconds.
+◊ Suite WishUnitTests started.
+◊ Test wishTypeCaseOrder() started.
+√ Test wishTypeCaseOrder() passed after 0.001 seconds.
+◊ Test participantsByType() started.
+√ Test participantsByType() passed after 0.001 seconds.
+◊ Test busyAndWishOfFollowActive() started.
+√ Test busyAndWishOfFollowActive() passed after 0.001 seconds.
+◊ Test makeIDIsIncreasingAndInitAvoidsCollisions() started.
+√ Test makeIDIsIncreasingAndInitAvoidsCollisions() passed after 0.001 seconds.
+√ Suite WishUnitTests passed after 0.001 seconds.
+◊ Suite WishUnlockTests started.
+◊ Test unlockedDecorIsMonotonicAndRecordedOnce() started.
+√ Test unlockedDecorIsMonotonicAndRecordedOnce() passed after 0.856 seconds.
+√ Suite WishUnlockTests passed after 0.856 seconds.
+◊ Suite WorldEventTests started.
+◊ Test crossingBridgeRecordsCrossedBridgeWithAppNames() started.
+√ Test crossingBridgeRecordsCrossedBridgeWithAppNames() passed after 0.056 seconds.
+◊ Test collapsedPlankRecordsDropFallAndLanding() started.
+√ Test collapsedPlankRecordsDropFallAndLanding() passed after 0.021 seconds.
+◊ Test unreachableSeekRecordsWaitingStartedOnce() started.
+√ Test unreachableSeekRecordsWaitingStartedOnce() passed after 0.005 seconds.
+◊ Test closingWindowRecordsFallFromItsApp() started.
+√ Test closingWindowRecordsFallFromItsApp() passed after 0.001 seconds.
+◊ Test storyStartRecordsRoundStartedWithNullActorAndTruncatedTime() started.
+√ Test storyStartRecordsRoundStartedWithNullActorAndTruncatedTime() passed after 0.001 seconds.
+√ Suite WorldEventTests passed after 0.086 seconds.
+◊ Suite WorldResetTests started.
+◊ Test resetWorldClearsWishesAndDecorIndependentOfWishState() started.
+√ Test resetWorldClearsWishesAndDecorIndependentOfWishState() passed after 4.532 seconds.
+√ Suite WorldResetTests passed after 4.532 seconds.
+√ Test run with 605 tests in 141 suites passed after 117.054 seconds.

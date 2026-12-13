@@ -1,0 +1,49 @@
+# ---- 构建产物 ----
+.build/
+*.build/
+.build-*
+.build-setup/
+
+# ---- 一次性安装残留（体积大，换机器重新下载即可）----
+# 注意：vsdownload.py 要入库（README 引用了它），只有解包出来的目录不入库
+swift-installer.exe
+swift-layout/
+msvc-sdk/
+msvc-tools/
+msvc-redist-extract/
+swift-test/
+
+# ---- 只含核心的本地测试副本（由 scripts/make-core-copy.sh 从 windowfolk-upstream 生成）----
+windowfolk-core/
+
+# ---- 调试产物 ----
+*.log
+*.bmp
+shot*.png
+shot*.bmp
+chk*.png
+chk*.bmp
+live-*.png
+diff-*.png
+orig-*.png
+suite-results*.txt
+probe*.txt
+tz-crashes.txt
+tz-progress.txt
+
+# ---- 本机运行数据（存档、事件、日记、LLM 设置）----
+# 只挡仓库根目录的这一层；docs/ 里的验证产物（如 validation/.../events.jsonl）要保留
+/world.json
+/events.jsonl
+/diary.jsonl
+/llm-settings.json
+.workbuddy/
+
+# ---- 系统 ----
+.DS_Store
+Thumbs.db
+desktop.ini
+
+# ---- 与本项目无关的散落文件（同一工作目录里的其它任务产物）----
+pelican-bike.html
+*.miora
